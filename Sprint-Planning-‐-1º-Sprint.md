@@ -23,7 +23,7 @@ El objetivo final de esto esto es alcanzar con éxito la primera entrega evaluab
 
 ## Entregable esperado
 
-Documento de especificación del proyecto PrioritarIA, en PDF con número de versión en el nombre, subido al repositorio de GitHub y enlazado al Foro de Entregas.
+Documento de especificación del proyecto PrioritarIA (máximo 2 páginas sin contar imágenes ni referencias), en PDF con número de versión en el nombre, subido al repositorio de GitHub y enlazado al Foro de Entregas. Si falta espacio, se realizarán apéndices en un PDF aparte.
 
 ## Riesgos para el sprint
 

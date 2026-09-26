@@ -35,3 +35,18 @@ Documento de especificación del proyecto PrioritarIA (máximo 2 páginas sin co
 
 
 # Sprint Retrospective - 1º Sprint.
+
+
+# AI Log - 1º Sprint
+
+### Entrada 1
+- Fecha: 
+- Herramienta:
+- Usado por: 
+- Prompt:
+- Output:
+- ¿Cómo se usó? / ¿qué se cambió?:
+- Crítica al output (3-5 líneas):
+- Enlace al log:
+
+

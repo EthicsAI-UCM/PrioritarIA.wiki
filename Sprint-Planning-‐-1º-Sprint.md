@@ -29,3 +29,9 @@ Documento de especificación del proyecto PrioritarIA (máximo 2 páginas sin co
 
 - Poco margen de tiempo, ya que el sprint comenzó antes de que repartiérmos las tareas entre el equipo.
 - Al especificar el sistema de triaje/priorización, pueden surgir desacuerdos éticos dentro del propio grupo sobre qué casos deberían considerarse más urgentes (tendremos que dejar claro cómo resolveremos esos desacuerdos si surgen durante el sprint).
+
+# Sprint Review - 1º Sprint.
+
+
+
+# Sprint Retrospective- 1º Sprint.

@@ -34,4 +34,4 @@ Documento de especificación del proyecto PrioritarIA (máximo 2 páginas sin co
 
 
 
-# Sprint Retrospective- 1º Sprint.
+# Sprint Retrospective - 1º Sprint.

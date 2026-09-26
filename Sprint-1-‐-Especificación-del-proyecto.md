@@ -10,7 +10,7 @@ El objetivo final de esto esto es alcanzar con éxito la primera entrega evaluab
 
 - Isaura —> Rol: Creative Director (Sur)
 - Marcos Poza Calvo -> Rol: Product Owner (Norte)
-- Carla López Priego -> Rol: Experta en Git (Nor-este)
+- Carla López Priego -> Rol: Experta en Git (Este)
 - Claudia Herce Sánchez -> Rol: Scrum Master (Este)
 - Lucía Gimenez -> Rol: Research Lead (Oeste)
 - Maria del Carmen Granados Villa -> Rol: Team Advocate (Sur)

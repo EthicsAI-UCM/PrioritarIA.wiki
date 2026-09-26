@@ -12,7 +12,7 @@ El objetivo final de esto esto es alcanzar con éxito la primera entrega evaluab
 - Marcos Poza Calvo -> Rol: Product Owner (Norte)
 - Carla López Priego -> Rol: Experta en Git (Este)
 - Claudia Herce Sánchez -> Rol: Scrum Master (Este)
-- Lucía Gimenez -> Rol: Research Lead (Oeste)
+- Lucía Gimenez García -> Rol: Research Lead (Oeste)
 - Maria del Carmen Granados Villa -> Rol: Team Advocate (Sur)
 
 ## Decisiones clave tomadas

@@ -50,7 +50,7 @@ Documento de especificación del proyecto PrioritarIA (máximo 2 páginas sin co
 
 - La lluvia de ideas se documentó de forma estructurada, dando una base sólida y bien justificada para elegir PrioritarIA frente a otras propuestas.
 - El reparto de roles Scrum y los dos roles adicionales permitió avanzar en paralelo en varias secciones de la especificación.
-- Buen nivel de referencias (6 en total).
+- Buen nivel de referencias (7 en total).
 
 ## Qué se puede mejorar
 
@@ -64,6 +64,14 @@ Documento de especificación del proyecto PrioritarIA (máximo 2 páginas sin co
 3. Dejar el último día antes de la entrega como repaso general de los documentos a entregar.
 4. Fijar checkpoints cortos cada 2-3 días en el grupo para que las decisiones importantes del proyecto se tomen de forma conjunta y no de forma aislada.
 
+# Declaración de Contribuciones - 1º Sprint
+
+- Lucía (Research Lead): búsqueda de referencias, casos de uso (BOSCO, SyRI) e investigación.
+- Isaura (Creative Director): redacción de la sección de integrantes del grupo y y apoyo en la revisión y organización de los apéndices.
+- Carmen (Team Advocate): aportación principal en la redacción de la especificación del proyecto y líderazgo en la sesión de lluvia de ideas.
+- Marcos (Product Owner): definición central del producto y aportación en la redacción de la especificación del proyecto.
+- Claudia (Scrum Master): participación en la redacción del documento entregable, realización de la presentación del pitch y revisión del marco de trabajo.
+- Carla (Experta Git): creación del respositorio, estructura de carpetas, gestión de la Wiki y el tablero.
 
 
 # AI Log - 1º Sprint

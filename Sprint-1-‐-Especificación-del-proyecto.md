@@ -8,7 +8,7 @@ El objetivo final de esto esto es alcanzar con éxito la primera entrega evaluab
 
 ## Participantes
 
-- Isaura Silva—> Rol: Creative Director (Sur)
+- Isaura Silva -> Rol: Creative Director (Sur)
 - Marcos Poza Calvo -> Rol: Product Owner (Norte)
 - Carla López Priego -> Rol: Experta en Git (Este)
 - Claudia Herce Sánchez -> Rol: Scrum Master (Este)

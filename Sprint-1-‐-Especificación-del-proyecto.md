@@ -70,7 +70,7 @@ Documento de especificación del proyecto PrioritarIA (máximo 2 páginas sin co
 - Isaura (Creative Director): redacción de la sección de integrantes del grupo y y apoyo en la revisión y organización de los apéndices.
 - Carmen (Team Advocate): aportación principal en la redacción de la especificación del proyecto y líderazgo en la sesión de lluvia de ideas.
 - Marcos (Product Owner): definición central del producto y aportación en la redacción de la especificación del proyecto.
-- Claudia (Scrum Master): participación en la redacción del documento entregable, realización de la presentación del pitch y revisión del marco de trabajo.
+- Claudia (Scrum Master): participación en la redacción del documento entregable, realización de la presentación y revisión del marco de trabajo.
 - Carla (Experta Git): creación del respositorio, estructura de carpetas, gestión de la Wiki y el tablero.
 
 

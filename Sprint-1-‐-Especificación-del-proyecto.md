@@ -39,6 +39,10 @@ Documento de especificación del proyecto PrioritarIA (máximo 2 páginas sin co
   completa: foco, uso de IA, actores, originalidad, riesgos y 6 referencias).
 - Apéndice B: "Lluvia de Ideas y Selección del Proyecto 2030" (registro de las 12 ideas generadas y justificación de la elección final).
 
+## Feedback recibido (pitch y debate)
+
+`[PENDIENTE — lo rellenaremos después de la presentación del 30/9]`
+
 
 # Sprint Retrospective - 1º Sprint.
 

@@ -46,7 +46,7 @@ Documento de especificación del proyecto PrioritarIA (máximo 2 páginas sin co
 
 - La lluvia de ideas se documentó de forma estructurada, dando una base sólida y bien justificada para elegir PrioritarIA frente a otras propuestas.
 - El reparto de roles Scrum y los dos roles adicionales permitió avanzar en paralelo en varias secciones de la especificación.
-- Buen nivel de referencias (6 en total)
+- Buen nivel de referencias (6 en total).
 
 ## Qué se puede mejorar
 

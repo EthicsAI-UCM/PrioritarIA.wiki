@@ -69,13 +69,13 @@ Documento de especificación del proyecto PrioritarIA (máximo 2 páginas sin co
 # AI Log - 1º Sprint
 
 ### Entrada 1
-- Fecha: 
-- Herramienta:
-- Usado por: 
-- Prompt:
-- Output:
-- ¿Cómo se usó? / ¿qué se cambió?:
-- Crítica al output (3-5 líneas):
-- Enlace al log:
+- Fecha: 27/09/2026
+- Herramienta: Claude
+- Usado por: Carmen Granados
+- Prompt: Le expliqué el contexto del proyecto y después de mencionar algunos riesgos éticos le pregunté si nos podíamos haber dejado alguno.
+- Output: El me propuso más riegos éticos.
+- ¿Cómo se usó? / ¿qué se cambió?: Me ayudó a ver algunos riegos que yo no había tenido en cuenta y a mejorar o replantearme otros que si había sabido ver yo.
+- Crítica al output (3-5 líneas): 
+- Enlace al log: https://claude.ai/share/9cdfcf54-9e02-4fb1-ae7a-cc2ca9efc552
 
 

@@ -83,7 +83,7 @@ Documento de especificación del proyecto PrioritarIA (máximo 2 páginas sin co
 - Prompt: Le expliqué el contexto del proyecto y después de mencionar algunos riesgos éticos le pregunté si nos podíamos haber dejado alguno.
 - Output: El me propuso más riegos éticos.
 - ¿Cómo se usó? / ¿qué se cambió?: Me ayudó a ver algunos riegos que yo no había tenido en cuenta y a mejorar o replantearme otros que si había sabido ver yo.
-- Crítica al output (3-5 líneas): 
+- Crítica al output: Me ha dado un output muy completo y ha entendido bastante bien de lo que iba el proyecto, por lo que me ha servido bastante para completar el trabajo. 
 - Enlace al log: https://claude.ai/share/9cdfcf54-9e02-4fb1-ae7a-cc2ca9efc552
 
 

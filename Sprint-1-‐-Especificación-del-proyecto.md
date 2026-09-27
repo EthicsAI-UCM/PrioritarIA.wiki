@@ -18,7 +18,7 @@ El objetivo final de esto esto es alcanzar con éxito la primera entrega evaluab
 ## Decisiones clave tomadas
 
 - Repartidos los roles Scrum obligatorios (Scrum Master, Product Owner, Team Advocate , Experta en Git) y dos adicionales (Creative Director, Research Lead) para que la carga del sprint quede bien repartida. Varias personas del grupo podrían haber asumido más de un rol, pero se optó por asignar a cada persona aquel con el que más iba a aprender. 
-- Canal de comunicación: WhatsApp para cosas urgentes y reuniones semanales para la toma de decisión en el desarrollo del proyecto.
+- Canal de comunicación: WhatsApp para comunicación instantánea y dudas urgentes, Discrod para realizar las reuniones Scrum (Sprint Planning, Review y Retrospective) y reuniones presenciales semanales para la toma de decisión en el desarrollo del proyecto.
 - Reparto de tareas del sprint entre los 6 integrantes (se puede observar en el tablero del proyecto).
 
 ## Entregable esperado

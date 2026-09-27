@@ -32,9 +32,34 @@ Documento de especificación del proyecto PrioritarIA (máximo 2 páginas sin co
 
 # Sprint Review - 1º Sprint.
 
+## Qué se entregó
+
+- Documento principal de especificación: "Sprint 1 - PrioritarIA".
+- Apéndice A: "Definición del proyecto 2030 de PrioritarIA" (especificación
+  completa: foco, uso de IA, actores, originalidad, riesgos y 6 referencias).
+- Apéndice B: "Lluvia de Ideas y Selección del Proyecto 2030" (registro de las 12 ideas generadas y justificación de la elección final).
 
 
 # Sprint Retrospective - 1º Sprint.
+
+## Qué funcionó bien
+
+- La lluvia de ideas se documentó de forma estructurada, dando una base sólida y bien justificada para elegir PrioritarIA frente a otras propuestas.
+- El reparto de roles Scrum y los dos roles adicionales permitió avanzar en paralelo en varias secciones de la especificación.
+- Buen nivel de referencias (6 en total)
+
+## Qué se puede mejorar
+
+- Falta de organización de cara a la fecha de entrega.
+- La comunicación a la hora de realizar tareas de forma paralela para no solaparse y tomar decisiones sobre el proyecto de forma grupal.
+
+## Acciones concretas para el Sprint 2
+
+1. Antes de dar por cerrado un documento de entrega, hacer una revisión de los puntos a completar del marco (una persona distinta debe mirar lo redactado para cada sección).
+2. Mantener la wiki y los PDFs sincronizados en los datos que aparecen en ambos sitios.
+3. Dejar el último día antes de la entrega como repaso general de los documentos a entregar.
+4. Fijar checkpoints cortos cada 2-3 días en el grupo para que las decisiones importantes del proyecto se tomen de forma conjunta y no de forma aislada.
+
 
 
 # AI Log - 1º Sprint

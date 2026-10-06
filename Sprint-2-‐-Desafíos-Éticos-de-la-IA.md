@@ -22,7 +22,7 @@ El objetivo final es asegurar que todo quede bien documentado y justificado con 
 
 ## Entregable esperado
 
-Documento principal de resumen del Sprint 2 (máximo 2 páginas en PDF) subido a la carpeta `/Sprint 2/` del repositorio de GitHub y enlazado al Foro de Entregas, acompañado de los anexos complementarios (Especificación V2, Arquitectura/GUI, Explicabilidad en capas y Desafíos Éticos & Robustez).
+Documento de especificación del proyecto PrioritarIA ("Sprint 2: Entrega Desafíos Éticos de la IA", máximo 2 páginas), en PDF subido al repositorio de GitHub y enlazado al Foro de Entregas. El resto de apartados se presentan en los apéndices en PDF adjuntos ("Anexo - Definición del proyecto 2030 v2.0", "Anexo: Mock-ups", "Anexo - Explicabilidad" y "Anexo - Personalización"), junto a la grabación de la mini-deliberación democrática en formato de audio.
 
 ## Riesgos para el sprint
 

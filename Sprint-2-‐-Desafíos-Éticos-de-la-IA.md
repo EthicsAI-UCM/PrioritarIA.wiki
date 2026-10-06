@@ -34,10 +34,10 @@ Documento principal de resumen del Sprint 2 (máximo 2 páginas en PDF) subido a
 ## Qué se entregó
 
 - Documento principal de resumen: "Sprint 2 - Resumen de Desafíos Éticos y Mejoras de PrioritarIA" (máx. 2 páginas).
-- Apéndice A: "Especificación del Proyecto PrioritarIA V2" (revisada tras el debate del Sprint 1).
-- Apéndice B: "Diseño de Arquitectura y Prototipo Low-Fi de GUI".
-- Apéndice C: "Diagramas de Explicabilidad en Capas (Nivel Ciudadano vs. Nivel Regulador/Auditoría)".
-- Apéndice D: "Análisis de Desafíos Éticos, Posturas Macro y Pruebas de Robustez (10 Casos Límite / Jailbreaks)".
+- Anexo A: "Especificación del Proyecto PrioritarIA V2" (revisada tras el debate del Sprint 1).
+- Anexo B: "Mock-ups".
+- Anexo C: "Diagramas de Explicabilidad en Capas (Nivel Ciudadano vs. Nivel Regulador/Auditoría)".
+- Anexo D: "Personalización".
 
 ## Feedback recibido (pitch y debate)
 

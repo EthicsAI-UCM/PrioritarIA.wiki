@@ -23,7 +23,7 @@ El objetivo final de esto esto es alcanzar con éxito la primera entrega evaluab
 
 ## Entregable esperado
 
-Documento de especificación del proyecto PrioritarIA ("Sprint 2: Entrega Desafíos Éticos de la IA", máximo 2 páginas sin contar imágenes ni referencias), en PDF subido al repositorio de GitHub y enlazado al Foro de Entregas. Al superar el límite de espacio, el resto de apartados se presentan en los apéndices en PDF adjuntos ("Anexo - Definición del proyecto 2030 v2.0", "Anexo: Mock-ups", "Anexo - Explicabilidad" y "Anexo - Personalización"), junto a la grabación de la mini-deliberación democrática en formato de audio.
+Documento de especificación del proyecto PrioritarIA (máximo 2 páginas sin contar imágenes ni referencias), en PDF con número de versión en el nombre, subido al repositorio de GitHub y enlazado al Foro de Entregas. Si falta espacio, se realizarán apéndices en un PDF aparte. 
 
 ## Riesgos para el sprint
 

@@ -2,9 +2,9 @@
 
 ## Objetivo del Sprint (Sprint Goal)
 
-En este _Sprint_ queremos profundizar en la especificación de PrioritarIA cubriendo los puntos vulnerables detectados en el debate del Sprint 1, abordar los desafíos éticos avanzados exigidos por el marco de la asignatura (riesgos a gran escala, reflexiones macro, límites de personalización y pruebas de robustez/jailbreak) y aterrizar el sistema mediante esquemas de arquitectura, prototipos de interfaz (GUI low-fi) y diagramas de explicabilidad en capas.
+En este _Sprint_ queremos mejorar la especificación de PrioritarIA para cerrar las críticas recibidas en el debate del Sprint 1. Además, abordaremos en profundidad los desafíos éticos requeridos en la asignatura: analizar el impacto del sistema en escenarios a gran escala, reflexionar sobre las posturas "macro" frente a la IA (aceleracionistas, safetyistas y escépticos), fijar los límites de la personalización y evaluar la robustez del modelo mediante 10 casos límite y pruebas de jailbreak. Finalmente, bajaremos a la tierra el diseño del sistema mediante esquemas de arquitectura, prototipos de interfaz (GUI low-fi) y diagramas de explicabilidad en capas dirigidos tanto a la ciudadanía como a los reguladores.
 
-El objetivo final es alcanzar con éxito la segunda entrega evaluable garantizando una sólida trazabilidad y un alto nivel de rigor ético y técnico.
+El objetivo final es asegurar que todo quede bien documentado y justificado con el rigor ético y técnico que exige el proyecto.
 
 ## Participantes
 
@@ -17,19 +17,16 @@ El objetivo final es alcanzar con éxito la segunda entrega evaluable garantizan
 
 ## Decisiones clave tomadas
 
-- Mantener la misma distribución de roles Scrum para consolidar las competencias adquiridas en el Sprint 1.
-- Estructurar el repositorio creando la carpeta `/Sprint 2/` para alojar la nueva documentación (Especificación V2, memoria condensada de 2 páginas y apéndices de ética y diseño).
-- Establecer revisiones intermedias cada 3 días supervisadas mediante el tablero Kanban por Carla y Claudia para evitar cuellos de botella en la entrega.
-- Exigir la publicación activa de los enlaces públicos a las conversaciones de IA utilizadas por cada integrante del equipo para cumplir estrictamente la política de transparencia de la asignatura.
+- Establecer un protocolo de seguimiento activo mediante revisiones periódicas cada 3 días en el tablero Kanban, supervisado por Carla y Claudia (Este), para garantizar un avance progresivo y evitar cuellos de botella en la entrega final.
+- Mantener los mismos roles Scrum respecto al Sprint 1 ya que nos llevaron a un buen desempeño en la primera entrega.
 
 ## Entregable esperado
 
-Documento principal de resumen del Sprint 2 (máximo 2 páginas en PDF) subido a la carpeta `/Sprint 2/` del repositorio de GitHub y enlazado al Foro de Entregas, acompañado de los apéndices complementarios (Especificación V2, Arquitectura/GUI, Explicabilidad en capas y Desafíos Éticos & Robustez).
+Documento principal de resumen del Sprint 2 (máximo 2 páginas en PDF) subido a la carpeta `/Sprint 2/` del repositorio de GitHub y enlazado al Foro de Entregas, acompañado de los anexos complementarios (Especificación V2, Arquitectura/GUI, Explicabilidad en capas y Desafíos Éticos & Robustez).
 
 ## Riesgos para el sprint
 
 - Elevado volumen de material complementario y diagramas visuales a desarrollar en dos semanas.
-- Inconsistencia o tono poco natural si se redactan las secciones mediante asistentes de IA sin una revisión cruzada exhaustiva entre miembros del grupo.
 
 
 # Sprint Review - 2º Sprint.
@@ -51,40 +48,38 @@ Documento principal de resumen del Sprint 2 (máximo 2 páginas en PDF) subido a
 
 ## Qué funcionó bien
 
-- La redacción de la Especificación V2 solucionó de forma integral las críticas recibidas en el primer debate (tiempo de espera, explicabilidad activa al ciudadano y métricas objetivas).
-- Buena coordinación entre las tareas visuales (diagramas de explicabilidad y prototipos GUI) y la redacción teórica del marco ético.
+- En la redacción de la Especificación V2 se solucionaron todas las críticas recibidas en el debate del Sprint 1 (explicabilidad activa al ciudadano,separación estrica de colas).
 - Mantenimiento actualizado y gradual del repositorio de GitHub y la Wiki del proyecto.
+- Reparto de tareas equitativo y acorde al rol de cada integrante del equipo.
 
 ## Qué se puede mejorar
 
-- Planificar la finalización de los borradores con al menos 24-48 horas de antelación para realizar la lectura cruzada con mayor tranquilidad.
-- Homogeneizar el formato final de los PDF y esquemas visuales antes de la subida definitiva a la plataforma.
+`[PENDIENTE — lo rellenaremos cuando finalice el Sprint 2]`
 
 ## Acciones concretas para el Sprint 3
 
-1. Mantener el protocolo de revisión cruzada obligatoria antes de consolidar la entrega en la rama principal (*main*).
-2. Sincronizar el contenido de las entregas escritas con el soporte visual de la presentación con mayor antelación.
-3. Consolidar el repositorio final asegurando la trazabilidad completa de los apéndices y registros de IA.
-
+`[PENDIENTE — lo rellenaremos cuando finalice el Sprint 2]`
 
 # Declaración de Contribuciones - 2º Sprint
 
-- Lucía (Research Lead): investigación de riesgos a gran escala, análisis de impacto social en millones de usuarios y soporte en fuentes de robustez.
-- Isaura (Creative Director): diseño de los mock-ups de arquitectura, prototipo low-fi de la GUI municipal y diagramas de explicabilidad en capas.
-- Carmen (Team Advocate): redacción de la Especificación V2 del proyecto, adaptación a las críticas del debate y análisis del bloque de personalización y neutralidad.
-- Marcos (Product Owner): definición de las pruebas de robustez (10 casos límite / jailbreaks) y coordinación general de la memoria de entrega.
-- Claudia (Scrum Master): redacción de la reflexión sobre posturas macro (Aceleracionistas, Safetyistas, Escépticos) y seguimiento de las metodologías ágiles del equipo.
-- Carla (Experta Git): gestión y organización de la carpeta `/Sprint 2/` en GitHub, mantenimiento de la Wiki, gestión del tablero Kanban y consolidación de los AI Logs.
+- Lucía (Research Lead): diseño del esquema de arquitectura del sistema y desarrollo de los prototipos low-fi de la GUI municipal.
+- Isaura (Creative Director): análisis de riesgos a gran escala y evaluación de impacto social en millones de usuarios.
+- Carmen (Team Advocate): redacción de la Especificación V2 del proyecto (incorporando las correcciones del debate del Sprint 1) y análisis de las posturas macro (Aceleracionistas, Safetyistas y Escépticos).
+- Marcos (Product Owner): definición de las pruebas de robustez (10 casos límite y respuestas frente a jailbreaks), preparación del soporte visual para la presentación (Pitch) y coordinación general del documento de entrega.
+- Claudia Herce Sánchez (Scrum Master): diseño del diagrama de explicabilidad en capas (enfoque Ciudadano/Familias), análisis del bloque de personalización y sus límites éticos, y seguimiento de las metodologías ágiles del equipo.
+- Carla López Priego (Experta Git): diseño del diagrama de explicabilidad en capas (enfoque Regulador/AESIA/Auditoría), gestión y organización de la carpeta `/Sprint 2/` en GitHub, mantenimiento de la Wiki (Sprint Planning, Review y Retrospective), gestión del tablero Kanban y consolidación del AI Log.
 
+**Trabajo colaborativo del equipo:**
+Asimismo, la totalidad del equipo ha participado de forma conjunta en la organización, moderación y grabación de la mini-deliberación democrática (audio de 30-45 min con perfiles externos), así como en la redacción y síntesis del documento principal resumen del Sprint 2 (PDF de 2 páginas).
 
 # AI Log - 2º Sprint
 
 ### Entrada 1
-- Fecha: 06/10/2026
-- Herramienta: ChatGPT / Claude
-- Usado por: Carla López
-- Prompt: Le proporcioné las observaciones recibidas en el debate del Sprint 1 y la Especificación V2 redactada por Carmen, pidiéndole organizar las tareas del tablero Kanban y estructurar la plantilla Markdown para el Sprint 2 en la Wiki.
-- Output: Proporcionó la lista de tareas faltantes para el tablero Kanban y la plantilla estructurada para la Wiki adaptada al formato de la asignatura.
-- ¿Cómo se usó? / ¿qué se cambió?: Se utilizó para asegurar que no quedara ningún entregable obligatorio fuera del plan del Sprint 2 y para mantener la coherencia de estilo con el Sprint 1.
-- Crítica al output: Entendió perfectamente las correcciones del debate y la estructura requerida por el profesor.
-- Enlace al log: `[Añadir enlace público compartido de la conversación]`
+- Fecha: 
+- Herramienta: 
+- Usado por:
+- Prompt:
+- Output: 
+- ¿Cómo se usó? / ¿qué se cambió?: 
+- Crítica al output: 
+- Enlace al log: 

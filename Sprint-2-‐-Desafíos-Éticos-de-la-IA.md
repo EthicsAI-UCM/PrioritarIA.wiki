@@ -48,7 +48,7 @@ Documento de especificación del proyecto PrioritarIA ("Sprint 2: Entrega Desaf�
 
 ## Qué funcionó bien
 
-- En la redacción de la Especificación V2 se solucionaron todas las críticas recibidas en el debate del Sprint 1 (explicabilidad activa al ciudadano,separación estrica de colas).
+- En la redacción de la Especificación V2 se solucionaron todas las críticas recibidas en el debate del Sprint 1 (explicabilidad activa al ciudadano, separación estrica de colas).
 - Mantenimiento actualizado y gradual del repositorio de GitHub y la Wiki del proyecto.
 - Reparto de tareas equitativo y acorde al rol de cada integrante del equipo.
 - Consenso y toma de decisiones conjunta en las reuniones diarias para avanzar en el proyecto.
@@ -56,6 +56,8 @@ Documento de especificación del proyecto PrioritarIA ("Sprint 2: Entrega Desaf�
 ## Qué se puede mejorar
 
 - Documentar y registrar las ideas y observaciones comentadas en las reuniones para evitar que se olviden y asegurar que todo el equipo las tenga presentes al realizar sus tareas.
+- Aplicar estrictamente el límite de tiempo en la revisión de tareas para evitar que el exceso de perfeccionismo bloquee nuestro avance.
+- Agendar con mayor antelación las actividades que dependen de personas ajenas al grupo (como la mini-deliberación) para no perder tiempo cuadrando horarios.
 
 ## Acciones concretas para el Sprint 3
 

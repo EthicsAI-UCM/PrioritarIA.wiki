@@ -8,12 +8,12 @@ El objetivo final es asegurar que todo quede bien documentado y justificado con 
 
 ## Participantes
 
-- Isaura Silva -> Rol: Creative Director (Sur)
-- Marcos Poza Calvo -> Rol: Product Owner (Norte)
-- Carla López Priego -> Rol: Experta en Git (Este)
-- Claudia Herce Sánchez -> Rol: Scrum Master (Este)
-- Lucía Gimenez García -> Rol: Research Lead (Oeste)
-- Maria del Carmen Granados Villa -> Rol: Team Advocate (Sur)
+* **Marcos Poza Calvo** - Product Owner *(NSEO: Norte)*
+* **Claudia Herce Sánchez** - Scrum Master *(NSEO: Este)*
+* **Maria del Carmen Granados Villa** - Team Advocate *(NSEO: Sur)*
+* **Carla López Priego** - Experta en Git *(NSEO: Este)*
+* **Lucía Gimenez García** - Research Lead *(NSEO: Oeste)*
+* **Isaura Silva** - Creative Director *(NSEO: Sur)*
 
 ## Decisiones clave tomadas
 

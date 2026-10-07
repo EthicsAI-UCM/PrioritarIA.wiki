@@ -40,4 +40,4 @@ Hemos aplicado la metodología ágil Scrum coordinando las tareas mediante un ta
 
 ## Política y Registro de IA (AI Log)
 
-De acuerdo con la política
+De acuerdo con la política espcificada en el README

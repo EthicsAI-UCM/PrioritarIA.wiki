@@ -1,4 +1,4 @@
-# PrioritarIA — Wiki del Proyecto
+# PrioritarIA - Wiki del Proyecto
 
 ¡Bienvenido/a a la Wiki oficial de **PrioritarIA**! Este espacio documenta el proceso de trabajo ágil, la toma de decisiones metodológicas y la trazabilidad del uso de Inteligencia Artificial a lo largo de la asignatura Etica de Datos e Inteligencia Artificial.
 

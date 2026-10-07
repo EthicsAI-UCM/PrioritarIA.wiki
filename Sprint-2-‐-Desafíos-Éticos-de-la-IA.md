@@ -76,11 +76,13 @@ Asimismo, la totalidad del equipo ha participado de forma conjunta en la organiz
 # AI Log - 2º Sprint
 
 ### Entrada 1
-- Fecha: 
-- Herramienta: 
-- Usado por:
-- Prompt:
+- Fecha: 06/10/2026
+- Herramienta: ChatGPT
+- Usado por: Lucía 
+- Prompt: Hola, he escrito esto sobre mi proyecto: "..." . hazme o bien una imagen para cada uno o bien algo que pueda copiar y pegar
 - Output: 
-- ¿Cómo se usó? / ¿qué se cambió?: 
-- Crítica al output: 
-- Enlace al log: 
+<img width="1312" height="1199" alt="image" src="https://github.com/user-attachments/assets/1c2c9cc2-089d-4f75-812a-dd765d5f820d" />
+
+- ¿Cómo se usó? / ¿qué se cambió?: se usó la imagen para el anexo del mock-up.
+- Crítica al output: no se ve del todo bien el detalle, pero sirve para un prototipo base simple.
+- Enlace al log: https://chatgpt.com/share/6ac6543a-b62c-83eb-8766-52c7ae1aa53b

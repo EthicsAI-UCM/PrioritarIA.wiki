@@ -40,4 +40,4 @@ Hemos aplicado la metodología ágil Scrum coordinando las tareas mediante un ta
 
 ## Política y Registro de IA (AI Log)
 
-De acuerdo con la política espcificada en el README
+Todo uso de IA generativa que haya sido utilizado en este proyecto se documentará en la sección **AI Log** de la página de cada sprint en la Wiki, incluyendo prompt, output, cómo se uso y una crítica al resultado.

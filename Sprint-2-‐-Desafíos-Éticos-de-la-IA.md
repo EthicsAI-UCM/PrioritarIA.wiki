@@ -38,6 +38,7 @@ Documento de especificación del proyecto PrioritarIA ("Sprint 2: Entrega Desaf�
 - Apéndice B: "Mock-ups y Prototipos Sencillos".
 - Apéndice C: "Diagramas de Explicabilidad en Capas (Nivel Ciudadano vs. Nivel Regulador/Auditoría)".
 - Apéndice D: "Personalización".
+- Apéndice E: "Reflexión posturas 'macro'"
 
 ## Feedback recibido (pitch y debate)
 

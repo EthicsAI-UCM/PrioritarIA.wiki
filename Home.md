@@ -15,12 +15,12 @@ Su objetivo central es optimizar el tiempo de atención a colectivos vulnerables
 
 Para consultar las actas de reuniones (*Planning, Review, Retrospective*) y la documentación específica de cada ciclo, accede a las páginas correspondientes:
 
-* Sprint 1 — Especificación del proyecto *(Entregado el 30/09/2026)*
-* Sprint 2 — Desafíos éticos IA *(Entregado el 11/10/2026)*
-* Sprint 3 — Implicaciones sociales IA *(Próximamente)*
-* Sprint 4 — Propiedad intelectual *(Próximamente)*
-* Sprint 5 — Privacidad *(Próximamente)*
-* Sprint 6 — Model Card Final *(Próximamente)*
+* Sprint 1 - Especificación del proyecto *(Entregado el 30/09/2026)*
+* Sprint 2 - Desafíos éticos IA *(Entregado el 11/10/2026)*
+* Sprint 3 - Implicaciones sociales IA *(Próximamente)*
+* Sprint 4 - Propiedad intelectual *(Próximamente)*
+* Sprint 5 - Privacidad *(Próximamente)*
+* Sprint 6 - Model Card Final *(Próximamente)*
 
 ---
 
@@ -28,13 +28,13 @@ Para consultar las actas de reuniones (*Planning, Review, Retrospective*) y la d
 
 Hemos aplicado la metodología ágil Scrum coordinando las tareas mediante un tablero Kanban en **GitHub Projects** y reuniones periódicas.
 
-### Roles del Equipo — Grupo 4
-* **Marcos Poza Calvo** — Product Owner *(NSEO: Norte)*
-* **Claudia Herce Sánchez** — Scrum Master *(NSEO: Este)*
-* **Maria del Carmen Granados Villa** — Team Advocate *(NSEO: Sur)*
-* **Carla López Priego** — Experta en Git *(NSEO: Este)*
-* **Lucía Gimenez García** — Research Lead *(NSEO: Oeste)*
-* **Isaura Silva** — Creative Director *(NSEO: Sur)*
+### Roles del Equipo - Grupo 4
+* **Marcos Poza Calvo** - Product Owner *(NSEO: Norte)*
+* **Claudia Herce Sánchez** - Scrum Master *(NSEO: Este)*
+* **Maria del Carmen Granados Villa** - Team Advocate *(NSEO: Sur)*
+* **Carla López Priego** - Experta en Git *(NSEO: Este)*
+* **Lucía Gimenez García** - Research Lead *(NSEO: Oeste)*
+* **Isaura Silva** - Creative Director *(NSEO: Sur)*
 
 ---
 

@@ -35,7 +35,7 @@ Documento de especificación del proyecto PrioritarIA ("Sprint 2: Entrega Desaf�
 
 - Documento principal de resumen: "Sprint 2 - Resumen de Desafíos Éticos y Mejoras de PrioritarIA" (máx. 2 páginas).
 - Apéndice A: "Especificación del Proyecto PrioritarIA V2" (revisada tras el debate del Sprint 1).
-- Apéndice B: "Mock-ups".
+- Apéndice B: "Mock-ups y Prototipos Sencillos".
 - Apéndice C: "Diagramas de Explicabilidad en Capas (Nivel Ciudadano vs. Nivel Regulador/Auditoría)".
 - Apéndice D: "Personalización".
 

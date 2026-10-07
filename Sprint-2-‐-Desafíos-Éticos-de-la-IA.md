@@ -83,7 +83,7 @@ Asimismo, la totalidad del equipo ha participado de forma conjunta en la organiz
 - Usado por: Lucía 
 - Prompt: Hola, he escrito esto sobre mi proyecto: "..." . hazme o bien una imagen para cada uno o bien algo que pueda copiar y pegar
 - Output: 
-<img width="1312" height="1199" alt="image" src="https://github.com/user-attachments/assets/1c2c9cc2-089d-4f75-812a-dd765d5f820d" />
+<img width="650" height="600" alt="image" src="https://github.com/user-attachments/assets/1c2c9cc2-089d-4f75-812a-dd765d5f820d" />
 
 - ¿Cómo se usó? / ¿qué se cambió?: se usó la imagen para el anexo del mock-up.
 - Crítica al output: no se ve del todo bien el detalle, pero sirve para un prototipo base simple.

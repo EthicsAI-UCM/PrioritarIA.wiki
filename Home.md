@@ -1,6 +1,6 @@
 # PrioritarIA — Wiki del Proyecto
 
-¡Bienvenido/a a la Wiki oficial de **PrioritarIA**! Este espacio documenta el proceso de trabajo ágil, la toma de decisiones metodológicas y la trazabilidad del uso de Inteligencia Artificial a lo largo de la asignatura *Ética de Datos e Inteligencia Artificial*.
+¡Bienvenido/a a la Wiki oficial de **PrioritarIA**! Este espacio documenta el proceso de trabajo ágil, la toma de decisiones metodológicas y la trazabilidad del uso de Inteligencia Artificial a lo largo de la asignatura Etica de Datos e Inteligencia Artificial.
 
 ---
 
@@ -15,18 +15,18 @@ Su objetivo central es optimizar el tiempo de atención a colectivos vulnerables
 
 Para consultar las actas de reuniones (*Planning, Review, Retrospective*) y la documentación específica de cada ciclo, accede a las páginas correspondientes:
 
-* **[Sprint 1 — Especificación del proyecto](#)** *(Entregado el 30/09/2026)*
-* **[Sprint 2 — Desafíos éticos IA](#)** *(Entregado el 11/10/2026)*
-* **[Sprint 3 — Implicaciones sociales IA](#)** *(Próximamente)*
-* **[Sprint 4 — Propiedad intelectual](#)** *(Próximamente)*
-* **[Sprint 5 — Privacidad](#)** *(Próximamente)*
-* **[Sprint 6 — Model Card Final](#)** *(Próximamente)*
+* Sprint 1 — Especificación del proyecto *(Entregado el 30/09/2026)*
+* Sprint 2 — Desafíos éticos IA *(Entregado el 11/10/2026)*
+* Sprint 3 — Implicaciones sociales IA *(Próximamente)*
+* Sprint 4 — Propiedad intelectual *(Próximamente)*
+* Sprint 5 — Privacidad *(Próximamente)*
+* Sprint 6 — Model Card Final *(Próximamente)*
 
 ---
 
 ## Metodología y Organización (Scrum)
 
-El equipo aplica la metodología ágil Scrum coordinándose mediante un tablero Kanban en **GitHub Projects** y reuniones periódicas.
+Hemos aplicado la metodología ágil Scrum coordinando las tareas mediante un tablero Kanban en **GitHub Projects** y reuniones periódicas.
 
 ### Roles del Equipo — Grupo 4
 * **Marcos Poza Calvo** — Product Owner *(NSEO: Norte)*

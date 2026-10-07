@@ -34,10 +34,10 @@ Documento de especificación del proyecto PrioritarIA ("Sprint 2: Entrega Desaf�
 ## Qué se entregó
 
 - Documento principal de resumen: "Sprint 2 - Resumen de Desafíos Éticos y Mejoras de PrioritarIA" (máx. 2 páginas).
-- Anexo A: "Especificación del Proyecto PrioritarIA V2" (revisada tras el debate del Sprint 1).
-- Anexo B: "Mock-ups".
-- Anexo C: "Diagramas de Explicabilidad en Capas (Nivel Ciudadano vs. Nivel Regulador/Auditoría)".
-- Anexo D: "Personalización".
+- Apéndice A: "Especificación del Proyecto PrioritarIA V2" (revisada tras el debate del Sprint 1).
+- Apéndice B: "Mock-ups".
+- Apéndice C: "Diagramas de Explicabilidad en Capas (Nivel Ciudadano vs. Nivel Regulador/Auditoría)".
+- Apéndice D: "Personalización".
 
 ## Feedback recibido (pitch y debate)
 
@@ -51,10 +51,11 @@ Documento de especificación del proyecto PrioritarIA ("Sprint 2: Entrega Desaf�
 - En la redacción de la Especificación V2 se solucionaron todas las críticas recibidas en el debate del Sprint 1 (explicabilidad activa al ciudadano,separación estrica de colas).
 - Mantenimiento actualizado y gradual del repositorio de GitHub y la Wiki del proyecto.
 - Reparto de tareas equitativo y acorde al rol de cada integrante del equipo.
+- Consenso y toma de decisiones conjunta en las reuniones diarias para avanzar en el proyecto.
 
 ## Qué se puede mejorar
 
-`[PENDIENTE — lo rellenaremos cuando finalice el Sprint 2]`
+- Documentar y registrar las ideas y observaciones comentadas en las reuniones para evitar que se olviden y asegurar que todo el equipo las tenga presentes al realizar sus tareas.
 
 ## Acciones concretas para el Sprint 3
 

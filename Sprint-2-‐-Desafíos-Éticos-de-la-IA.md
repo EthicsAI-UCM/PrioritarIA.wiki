@@ -62,7 +62,10 @@ Documento de especificación del proyecto PrioritarIA ("Sprint 2: Entrega Desaf�
 
 ## Acciones concretas para el Sprint 3
 
-`[PENDIENTE — lo rellenaremos cuando finalice el Sprint 2]`
+- **Cuaderno/Documento centralizado de notas de reunión:** Crear y mantener un documento compartido donde podamos registrar las ideas clave y observaciones de cada reunión diaria para que todos podamos consultarla cuando necesitemos.
+- **Tiempo límite en las revisiones:** Fijar un límite estricto de máximo 15 minutos por persona para la revisión de cada tarea entregada, evitando el exceso de perfeccionismo y asegurando que las tareas se realicen a buen ritmo.
+- **Planificación anticipada de actividades externas:** Planificar con al menos una semana de antelación cualquier colaboración con personas ajenas al equipo y la clase para entrevistas o mini-deliberaciones, fijando las fechas desde el Sprint Planning.
+- **Creación de rama y plantilla para el Sprint 3:** Configurar desde el día 1 la carpeta `/sprint3/` en GitHub y definir la plantilla del documento de 2 páginas para que cada integrante integre su parte de forma continua y sin prisas de última hora.
 
 # Declaración de Contribuciones - 2º Sprint
 

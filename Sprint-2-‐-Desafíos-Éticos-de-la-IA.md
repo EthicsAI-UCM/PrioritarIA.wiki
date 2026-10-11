@@ -22,7 +22,7 @@ El objetivo final es asegurar que todo quede bien documentado y justificado con 
 
 ## Entregable esperado
 
-Documento de especificación del proyecto PrioritarIA ("Sprint 2: Entrega Desafíos Éticos de la IA", máximo 2 páginas), en PDF subido al repositorio de GitHub y enlazado al Foro de Entregas. El resto de apartados se presentan en los apéndices en PDF adjuntos (Apéndices A a G: Definición del proyecto 2030 v2.0, Mock-ups y Arquitectura, Personalización, Explicabilidad en capas, Reflexión posturas macro, Robustez y casos límite, y Análisis de riesgos a gran escala), junto a la grabación de la mini-deliberación democrática en formato de audio.
+Documento de especificación del proyecto PrioritarIA ("Sprint 2: Entrega Desafíos Éticos de la IA", máximo 2 páginas), en PDF subido al repositorio de GitHub y enlazado al Foro de Entregas. El resto de apartados se presentan en los apéndices en PDF adjuntos (Apéndices A a G: Definición del proyecto 2030 v2.0, Mock-ups y Arquitectura, Personalización, Explicabilidad en capas, Reflexión posturas macro, Robustez y casos límite, y Análisis de riesgos a gran escala).
 
 ## Riesgos para el sprint
 
@@ -60,7 +60,6 @@ Documento de especificación del proyecto PrioritarIA ("Sprint 2: Entrega Desaf�
 
 - Documentar y registrar las ideas y observaciones comentadas en las reuniones para evitar que se olviden y asegurar que todo el equipo las tenga presentes al realizar sus tareas.
 - Aplicar estrictamente el límite de tiempo en la revisión de tareas para evitar que el exceso de perfeccionismo bloquee nuestro avance.
-- Agendar con mayor antelación las actividades que dependen de personas ajenas al grupo (como la mini-deliberación) para no perder tiempo cuadrando horarios.
 
 ## Acciones concretas para el Sprint 3
 

@@ -22,7 +22,7 @@ El objetivo final es asegurar que todo quede bien documentado y justificado con 
 
 ## Entregable esperado
 
-Documento de especificación del proyecto PrioritarIA ("Sprint 2: Entrega Desafíos Éticos de la IA", máximo 2 páginas), en PDF subido al repositorio de GitHub y enlazado al Foro de Entregas. El resto de apartados se presentan en los apéndices en PDF adjuntos ("Anexo - Definición del proyecto 2030 v2.0", "Anexo: Mock-ups", "Anexo - Explicabilidad" y "Anexo - Personalización"), junto a la grabación de la mini-deliberación democrática en formato de audio.
+Documento de especificación del proyecto PrioritarIA ("Sprint 2: Entrega Desafíos Éticos de la IA", máximo 2 páginas), en PDF subido al repositorio de GitHub y enlazado al Foro de Entregas. El resto de apartados se presentan en los apéndices en PDF adjuntos (Apéndices A a G: Definición del proyecto 2030 v2.0, Mock-ups y Arquitectura, Personalización, Explicabilidad en capas, Reflexión posturas macro, Robustez y casos límite, y Análisis de riesgos a gran escala), junto a la grabación de la mini-deliberación democrática en formato de audio.
 
 ## Riesgos para el sprint
 
@@ -33,12 +33,14 @@ Documento de especificación del proyecto PrioritarIA ("Sprint 2: Entrega Desaf�
 
 ## Qué se entregó
 
-- Documento principal de resumen: "Sprint 2 - Resumen de Desafíos Éticos y Mejoras de PrioritarIA" (máx. 2 páginas).
-- Apéndice A: "Especificación del Proyecto PrioritarIA V2" (revisada tras el debate del Sprint 1).
-- Apéndice B: "Mock-ups y Prototipos Sencillos".
-- Apéndice C: "Diagramas de Explicabilidad en Capas (Nivel Ciudadano vs. Nivel Regulador/Auditoría)".
-- Apéndice D: "Personalización".
-- Apéndice E: "Reflexión posturas 'macro'"
+- Documento principal: "Sprint 2 - Desafíos Éticos de la IA v1.0" (máx. 2 páginas).
+- Apéndice A: "Anexo - Definición del proyecto 2030 v2.0" (revisada tras el debate del Sprint 1).
+- Apéndice B: "Anexo - Mock-ups y Arquitectura v1.0".
+- Apéndice C: "Anexo - Personalización v1.0".
+- Apéndice D: "Anexo - Explicabilidad en capas v1.0" (nivel ciudadano y nivel regulador/auditoría).
+- Apéndice E: "Anexo - Reflexión posturas macro v1.0".
+- Apéndice F: "Anexo - Robustez y casos límite v1.0".
+- Apéndice G: "Anexo - Análisis de riesgos a gran escala v1.0".
 
 ## Feedback recibido (pitch y debate)
 
@@ -92,3 +94,12 @@ Asimismo, la totalidad del equipo ha participado de forma conjunta en la organiz
 - ¿Cómo se usó? / ¿qué se cambió?: se usó la imagen para el anexo del mock-up.
 - Crítica al output: no se ve del todo bien el detalle, pero sirve para un prototipo base simple.
 - Enlace al log: https://chatgpt.com/share/6ac6543a-b62c-83eb-8766-52c7ae1aa53b
+
+### Entrada 2
+- Fecha: 11/10/2026
+- Herramienta: Claude
+- Usado por: Marcos
+- Prompt: le pasamos el enunciado del Sprint 2, nuestros anexos del Sprint 1 y 2 y el repositorio de GitHub, y le pedimos que revisara que la entrega estaba completa frente a lo que pide el enunciado, que detectara posibles fallos o incoherencias entre documentos
+- Output: una lista de lo que faltaba por hacer y subir, incoherencias entre anexos, erratas, etc. 
+- ¿Cómo se usó? / ¿qué se cambió?: usamos la revisión como checklist para cerrar lo pendiente y corregir las incoherencias. 
+- Crítica al output: fue útil para detectar fallos que no habíamos visto entre documentos escritos por distintas personas. Aun así, algunos mecanismos propuestos (doble firma, congelación de pesos) son ideas nuestras sin validar con trabajadores sociales reales, y parte de la redacción había que ajustarla para que no sonara a IA.

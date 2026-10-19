@@ -32,7 +32,7 @@ Hemos aplicado la metodología ágil Scrum coordinando las tareas mediante un ta
 **Marcos Poza Calvo** 
 * Rol Scrum: **Product Owner**
 * Perfil: NSEO Norte | MBTI ENTJ (_Commander_)
-* Fortalezas: Comunicaciín directa, liderazgo, visión estratégica y adaptabilidad.
+* Fortalezas: Comunicación directa, liderazgo, visión estratégica y adaptabilidad.
 * Responsabilidades: Es el único responsable de maximizar el valor del producto resultante del trabajo del Scrum Team y de gestionar eficazmente el _Product Backlog_. Esto implica definir claramente el _Product Goal_, crear y ordenar los elementos de trabajo y asegurar que las prioridades sean transparentes para todos.
 
 **Claudia Herce Sánchez**

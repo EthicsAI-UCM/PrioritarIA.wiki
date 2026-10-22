@@ -18,8 +18,8 @@ El objetivo final es asegurar una especificación socialmente justa, técnicamen
 ## Decisiones clave tomadas
 
 - Mantener un seguimiento estricto en el tablero Kanban con revisiones cada 3 días supervisadas por Carla y Claudia para asegurar entregas graduales y evitar embotellamientos al final del ciclo.
-- Asignar de forma temprana la redacción del análisis de plausibilidad técnica (horizonte 2030) a la Experta Git (Carla) para comenzar la recopilación de referencias académicas y técnicas sólidas desde el inicio.
 - Crear un borrador compartido de notas diarias para aplicar directamente las acciones de mejora acordadas en la retrospectiva del Sprint 2.
+- Tener un número más elevado de reuniones grupales para que todos los miembros del equipo sigan de forma lineal el desarrollo del proyecto.
 
 ## Entregable esperado
 
@@ -27,7 +27,7 @@ Documento principal de síntesis del proyecto PrioritarIA ("Sprint 3: Implicacio
 
 ## Riesgos para el sprint
 
-- Elevada complejidad teórica al analizar la interseccionalidad y definir métricas de equidad cuantitativas/cualitativas en dos semanas.
+- Vamos a tener que tratar con teoria bastante compleja ya que tendremos que analizar la interseccionalidad y definir métricas de equidad cuantitativas/cualitativas en dos semanas.
 
 
 # Sprint Review - 3º Sprint.

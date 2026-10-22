@@ -1,0 +1,86 @@
+# Sprint Planning - 3º Sprint.
+
+## Objetivo del Sprint (Sprint Goal)
+
+En este Sprint abordaremos en profundidad las implicaciones sociales del sistema PrioritarIA para el reordenamiento de listas de espera en servicios públicos. A partir de las críticas recibidas en el debate del Sprint 2, blindaremos el proyecto respondiendo a todas las objeciones y justificando los cambios en la especificación. Analizaremos los riesgos y límites del sistema mediante una matriz de riesgos (mínimo 8), evaluación de plausibilidad técnica (horizonte 2030), definición de líneas rojas, protocolos de parada de emergencia y un canal integral de rendición de cuentas y reclamaciones. Asimismo, especificaremos los perfiles de usuarios y afectados, identificando colectivos vulnerables, situaciones de interseccionalidad y posibles fuentes de sesgo (en datos, modelo, producto y equipo), estableciendo compromisos de diseño claros y métricas de equidad para minimizar el impacto en colectivos en situación de desigualdad.
+
+El objetivo final es asegurar una especificación socialmente justa, técnicamente viable para 2030 y plenamente alineada con la gobernanza ética de algoritmos públicos.
+
+## Participantes
+
+* **Marcos Poza Calvo** - Product Owner *(NSEO: Norte)*
+* **Claudia Herce Sánchez** - Scrum Master *(NSEO: Este)*
+* **Maria del Carmen Granados Villa** - Team Advocate *(NSEO: Sur)*
+* **Carla López Priego** - Experta en Git *(NSEO: Este)*
+* **Lucía Gimenez García** - Research Lead *(NSEO: Oeste)*
+* **Isaura Silva** - Creative Director *(NSEO: Sur)*
+
+## Decisiones clave tomadas
+
+- Mantener un seguimiento estricto en el tablero Kanban con revisiones cada 3 días supervisadas por Carla y Claudia para asegurar entregas graduales y evitar embotellamientos al final del ciclo.
+- Asignar de forma temprana la redacción del análisis de plausibilidad técnica (horizonte 2030) a la Experta Git (Carla) para comenzar la recopilación de referencias académicas y técnicas sólidas desde el inicio.
+- Crear un borrador compartido de notas diarias para aplicar directamente las acciones de mejora acordadas en la retrospectiva del Sprint 2.
+
+## Entregable esperado
+
+Documento principal de síntesis del proyecto PrioritarIA ("Sprint 3: Implicaciones Sociales de la IA", máximo 2 páginas), en formato PDF subido al repositorio de GitHub y enlazado al Foro de Entregas. El resto de especificaciones detalladas se organizarán en los apéndices PDF adjuntos ("Anexo - Blindaje y especificación v3.0", "Anexo - Riesgos, Límites y Rendición de Cuentas", "Anexo - Plausibilidad y Viabilidad 2030" y "Anexo - Usuarios, Sesgos e Interseccionalidad").
+
+## Riesgos para el sprint
+
+- Elevada complejidad teórica al analizar la interseccionalidad y definir métricas de equidad cuantitativas/cualitativas en dos semanas.
+
+
+# Sprint Review - 3º Sprint.
+
+## Qué se entregó
+
+- Documento principal de resumen: "Sprint 3 - Implicaciones Sociales de la IA v1.0" (máx. 2 páginas).
+- Apéndice A: "Anexo - Blindaje y especificación v3.0" (revisada tras el debate del Sprint 2).
+- Apéndice B: "Anexo - Tabla de riesgos, líneas rojas y rendición de cuentas v1.0".
+- Apéndice C: "Anexo - Plausibilidad y viabilidad tecnológica horizonte 2030 v1.0".
+- Apéndice D: "Anexo - Usuarios, colectivos vulnerables, sesgos y equidad v1.0".
+
+## Feedback recibido (pitch y debate)
+
+`[PENDIENTE — se rellenará tras la presentación y debate del Sprint 3]`
+
+
+# Sprint Retrospective - 3º Sprint.
+
+## Qué funcionó bien
+
+- `[PENDIENTE — lo rellenaremos cuando finalice el Sprint 3]`
+
+## Qué se puede mejorar
+
+- `[PENDIENTE — lo rellenaremos cuando finalice el Sprint 3]`
+
+## Acciones concretas para el Sprint 4
+
+- `[PENDIENTE — lo rellenaremos cuando finalice el Sprint 3]`
+
+
+# Declaración de Contribuciones - 3º Sprint
+
+- **Lucía (Research Lead):** 
+- **Isaura (Creative Director):** 
+- **Carmen (Team Advocate):** 
+- **Marcos (Product Owner):** 
+- **Claudia Herce Sánchez (Scrum Master):** 
+- **Carla López Priego (Experta Git):** Redacción del estudio de plausibilidad y fragilidades del sistema, gestión de la carpeta `/sprint3/` y sus anexos en GitHub y actualización de la Wiki (Planning, Review y Retrospective).
+
+**Trabajo colaborativo del equipo:**
+Asimismo, la totalidad del equipo participará conjuntamente en la redacción y síntesis del documento principal del resumen del Sprint 3 y la preparación del debate correspondiente.
+
+
+# AI Log - 3º Sprint
+
+### Entrada 1
+- **Fecha:**
+- **Herramienta:** 
+- **Usado por:** 
+- **Prompt:** 
+- **Output:**
+- **¿Cómo se usó? / ¿qué se cambió?:** 
+- **Crítica al output:** 
+- **Enlace al log:** 

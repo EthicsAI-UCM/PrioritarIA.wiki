@@ -78,7 +78,7 @@ Documento de especificación del proyecto PrioritarIA ("Sprint 2: Entrega Desaf�
 - Carla López Priego (Experta Git): diseño del diagrama de explicabilidad en capas (enfoque Regulador/AESIA/Auditoría), gestión y organización de la carpeta `/Sprint 2/` en GitHub, mantenimiento de la Wiki (Sprint Planning, Review y Retrospective), gestión del tablero Kanban y consolidación del AI Log.
 
 **Trabajo colaborativo del equipo:**
-Asimismo, la totalidad del equipo ha participado de forma conjunta en la organización, moderación y grabación de la mini-deliberación democrática (audio de 30-45 min con perfiles externos), así como en la redacción y síntesis del documento principal resumen del Sprint 2 (PDF de 2 páginas).
+Asimismo, la totalidad del equipo ha participado de forma conjunta en la redacción y síntesis del documento principal resumen del Sprint 2 (PDF de 2 páginas).
 
 # AI Log - 2º Sprint
 

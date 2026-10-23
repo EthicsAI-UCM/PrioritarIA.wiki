@@ -63,8 +63,8 @@ Documento principal de síntesis del proyecto PrioritarIA ("Sprint 3: Implicacio
 # Declaración de Contribuciones - 3º Sprint
 
 - **Lucía (Research Lead):** 
-- **Isaura (Creative Director):** 
-- **Carmen (Team Advocate):** 
+- **Isaura (Creative Director):** Diseño del marco de rendición de cuentas (canales de reclamación, revisión humana y mecanismos de reparación) y revisión de la entrega final del sprint.
+- **Carmen (Team Advocate):** Definición de las líneas rojas del sistema (límites y prohibiciones estrictas), configuración de los roles del equipo para el Sprint 3 y redacción de la especificación V3.0 del proyecto (Apéndice A).
 - **Marcos (Product Owner):** 
 - **Claudia Herce Sánchez (Scrum Master):** 
 - **Carla López Priego (Experta Git):** Redacción del estudio de plausibilidad y fragilidades del sistema, gestión de la carpeta `/sprint3/` y sus anexos en GitHub y actualización de la Wiki (Planning, Review y Retrospective).

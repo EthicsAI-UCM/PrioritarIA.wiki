@@ -44,7 +44,43 @@ Documento de especificación del proyecto PrioritarIA ("Sprint 2: Entrega Desaf�
 
 ## Feedback recibido (pitch y debate)
 
-`[PENDIENTE — se rellenará tras la presentación y debate del Sprint 2]`
+### 1. Feedback sobre la Presentación y Exposición oral (Pitch)
+
+* **Formato de las Diapositivas:** Esta vez no hemos recibido críticas negativas sobre las diapositivas.
+* **Técnica de Exposición:**
+  * **Lucía (Research Lead) y Marcos (Product Owner):** El profesor nos indicó que debíamos mirar menos la pantalla durante la presentación y controlar mejor el contenido de las partes correspondientes a cada uno para mantener un contacto visual continuo y exclusivo con el público.
+
+---
+
+### 2. Feedback del Debate (Ataque y Defensa)
+
+* **Reutilización de datos e independencia de colas:**
+  * **Pregunta:** ¿Se reutiliza la información entre programas o existe un perfil universal por ciudadano? ¿Cómo se evita que una solicitud afecte a otra?
+  * **Respuesta:** Las colas son estrictamente independientes y la resolución de una ayuda no condiciona la adjudicación de las demás. La reutilización se limita a datos objetivos y oficiales ya aportados por el ciudadano para evitarle duplicar trámites.
+
+* **Doble firma y criterios para detectar casos "dudosos":**
+  * **Pregunta:** ¿En qué casos se exige exactamente la segunda firma y quién decide que un caso es dudoso?
+  * **Respuesta:** La IA deriva obligatoriamente el caso a supervisión humana cuando detecta alta incertidumbre o anomalías como saltos destacables en las colas. Realizaremos muestreos mensuales de auditoría sobre los resultados para que el sistema aprenda a catalogar errores y aciertos.
+
+* **Inalterabilidad de datos y visualización del ranking:**
+  * **Pregunta:** ¿Cómo se evita que el ciudadano intente manipular el sistema al ver su posición exacta en el ranking?
+  * **Punto a corregir en Sprint 3:** Los datos evaluados provienen de fuentes oficiales que no pueden ser manipulados. No obstante, para evitar conductas de ajuste o ansiedad, en el Sprint 3 sustituiremos la visualización de la posición numérica exacta por un nivel de riesgo/urgencia categorizado.
+
+* **Mecanismos de reparación y compensación retroactiva:**
+  * **Incoherencia cometida:** No se había previsto cómo compensar a una familia afectada por un retraso algorítmico o un error de duplicidad.
+  * **Punto a corregir en Sprint 3:** Planteamos incorporar un canal de reclamación con reparación o compensación administrativa/económica externa a través de los servicios de atención ciudadana, evitando alterar el ranking retroactivamente para no perjudicar a otros solicitantes.
+
+* **Consistencia del modelo técnico (ML vs. Árboles de decisión):**
+  * **Incoherencia en la documentación:** Discrepancia entre anexos que mencionaban ajuste de pesos por entrenamiento y la sección de explicabilidad que definía un sistema híbrido determinista con árboles de decisión.
+  * **Aclaración:** El modelo ajusta sus pesos mediante aprendizaje a partir de los datos, pero es estrictamente determinista en la asignación final de la posición.
+
+* **Prevalencia de la decisión humana y trazabilidad:**
+  * **Pregunta:** ¿Qué decisión prevalece si la IA y el humano no coinciden y cómo afecta a la objetividad y explicabilidad?
+  * **Respuesta:** Prevalece la recomendación del modelo en casos estándar y el criterio humano en casos de duda. Para garantizar la explicabilidad, cuando un trabajador social modifica manualmente la lista, el sistema le obliga a registrar la justificación motivada de su decisión.
+
+* **Vía rápida de emergencia y prevención del uso fraudulento:**
+  * **Pregunta:** ¿Cómo evitar que los usuarios marquen masivamente la casilla de riesgo de emergencia para saltarse la cola algorítmica y qué ocurre si mienten?
+  * **Respuesta:** Marcar la casilla de emergencia deriva la solicitud fuera del algoritmo para una atención social directa e inmediata. El uso engañoso o fraudulento de esta casilla conllevará sanciones administrativas para el usuario.
 
 
 # Sprint Retrospective - 2º Sprint.

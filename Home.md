@@ -16,8 +16,8 @@ Su objetivo central es optimizar el tiempo de atención a colectivos vulnerables
 Para consultar las actas de reuniones (*Planning, Review, Retrospective*) y la documentación específica de cada ciclo, accede a las páginas correspondientes:
 
 * Sprint 1 - Especificación del proyecto *(Entregado el 30/09/2026)*
-* Sprint 2 - Desafíos éticos IA *(Entregado el 11/10/2026)*
-* Sprint 3 - Implicaciones sociales IA *(Próximamente)*
+* Sprint 2 - Desafíos éticos IA (Entregado el 11/10/2026)*
+* Sprint 3 - Implicaciones Sociales de la IA (En curso — Entrega el 25/10/2026)*
 * Sprint 4 - Propiedad intelectual *(Próximamente)*
 * Sprint 5 - Privacidad *(Próximamente)*
 * Sprint 6 - Model Card Final *(Próximamente)*
@@ -60,8 +60,8 @@ Hemos aplicado la metodología ágil Scrum coordinando las tareas mediante un ta
 * Responsabilidades: Lidera el proceso de investigación, sustentado con evidencias sólidas y referencias académicas las decisiones tomadas en el proyecto.
 
 * **Isaura Silva**
-* Rol Scrum: **Creative & UX Lead**
-* Perfil: NSEO Este | MBTI ENFJ (_Protagonist_)
+* Rol Scrum: **Creative Director**
+* Perfil: NSEO Sur| MBTI ENFJ (_Protagonist_)
 * Fortalezas: Empatía, compromiso y mentalidad orientada al usuario.
 * Responsabilidades: Contribuye al incremento del producto asegurándose de que todos los artefactos, interfaces, diagramas y documentos mantengan una experiencia de usuario óptima, accesible, inclusiva y comprenesible.
 

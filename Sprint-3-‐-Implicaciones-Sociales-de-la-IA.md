@@ -49,16 +49,20 @@ Documento principal de síntesis del proyecto PrioritarIA ("Sprint 3: Implicacio
 
 ## Qué funcionó bien
 
-- `[PENDIENTE — lo rellenaremos cuando finalice el Sprint 3]`
+- Al crear el documento compartido de notas diarias aprobada en la retrospectiva del Sprint 2 evitamos pérdidas de información y pudimos trabajar todos de forma alineada.
+- Al tener la estructura de la carpeta `/sprint3/` y la plantilla de 2 páginas desde el primer día, la integración continua fue más fácil y no tuvimos prisas de última hora.
+- Las reuniones diarias cortas nos permitieron hacer un seguimiento lineal del proyecto sin dejar colgados a roles individuales.
 
 ## Qué se puede mejorar
 
-- `[PENDIENTE — lo rellenaremos cuando finalice el Sprint 3]`
+- Estudiar al comienzo del sprint la complejidad de los temas a estudiar para evitar pérdidas de tiempo en las reuniones conjuntas.
+- Tener en cuenta desde el primer momento la longitud de la que disopnemos para redactar los distintos puntos y no superar el límite marcado.
 
 ## Acciones concretas para el Sprint 4
 
-- `[PENDIENTE — lo rellenaremos cuando finalice el Sprint 3]`
-
+- **Time-boxing estricto para debates teóricos:** Limitar los debates conceptuales en reuniones a un máximo de 20 minutos; si no llegamos a un consenso, Lucia y Carmen (Research Lead / Team Advocate) tomarán la decisión ejecutiva.
+- **Congelación de formato 48 horas antes:** Dejar cerradas las tareas 2 días antes de la entrega final para dedicar las últimas 48 horas exclusivamente a la revisión cruzada de estilo y consistencia.
+- **Ensayo general:** Realizar un ensayo del pitch con cronómetro.
 
 # Declaración de Contribuciones - 3º Sprint
 

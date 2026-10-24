@@ -31,37 +31,37 @@ Hemos aplicado la metodología ágil Scrum coordinando las tareas mediante un ta
 ### Roles del Equipo - Grupo 4
 **Marcos Poza Calvo** 
 * Rol Scrum: **Product Owner**
-* Perfil: NSEO Norte MBTI ENTJ (Commander)
+* Perfil: NSEO Norte | MBTI ENTJ (Commander)
 * Fortalezas: Comunicación directa, liderazgo, visión estratégica y adaptabilidad.
 * Responsabilidades: Es el único responsable de maximizar el valor del producto resultante del trabajo del Scrum Team y de gestionar eficazmente el _Product Backlog_. Esto implica definir claramente el _Product Goal_, crear y ordenar los elementos de trabajo y asegurar que las prioridades sean transparentes para todos.
 
 **Claudia Herce Sánchez**
 * Rol Scrum: **Scrum Master**
-* Perfil: NSEO Este MBTI INFJ (Advocate)
+* Perfil: NSEO Este | MBTI INFJ (Advocate)
 * Fortalezas: Perfeccionismo, meticulosidad, empatía y visión ética.
 * Responsabilidades: Es el líder de servicio responsable de establecer Scrum conforme la guía, ayudando a todos a entender el funcionamiento de Scrum. Garantiza el rendimiento efectivo del equipo.
 
 * **Maria del Carmen Granados Villa**
 * Rol Scrum: **Team Advocate**
-* Perfil: NSEO Sur MBTI ENFJ (Protagonist)
+* Perfil: NSEO Sur | MBTI ENFJ (Protagonist)
 * Fortalezas: Escucha activa, comunicación empática, mediación y cohesión entre el grupo.
 * Responsabilidades: Vela por la integración, motivación y bienestar del grupo, garantizando la aplicación de los valores de Scrum.
 
 * **Carla López Priego**
 * Rol Scrum: **Experta Git**
-* Perfil: NSEO Norte MBTI ESFJ-A (Consul)
+* Perfil: NSEO Norte | MBTI ESFJ-A (Consul)
 * Fortalezas: Orden, método, resolución técnica y responsable.
 * Responsabilidades: Es la responsable de la infraestructura del repositorio, el control de las versiones y el soporte técnico a los compañeros en GitHub.
 
 * **Lucía Gimenez García**
 * Rol Scrum: **Research Lead**
-* Perfil: NSEO Oeste MBTI ENFJ (Protagonist)
+* Perfil: NSEO Oeste | MBTI ENFJ (Protagonist)
 * Fortalezas: Pensamiento innovador, visión holística, adaptabilidad y agilidad.
 * Responsabilidades: Lidera el proceso de investigación, sustentado con evidencias sólidas y referencias académicas las decisiones tomadas en el proyecto.
 
 * **Isaura Silva**
 * Rol Scrum: **Creative Director**
-* Perfil: NSEO Sur MBTI ENFJ (Protagonist)
+* Perfil: NSEO Sur | MBTI ENFJ (Protagonist)
 * Fortalezas: Empatía, compromiso y mentalidad orientada al usuario.
 * Responsabilidades: Contribuye al incremento del producto asegurándose de que todos los artefactos, interfaces, diagramas y documentos mantengan una experiencia de usuario óptima, accesible, inclusiva y comprenesible.
 

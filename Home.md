@@ -15,9 +15,9 @@ Su objetivo central es optimizar el tiempo de atención a colectivos vulnerables
 
 Para consultar las actas de reuniones (*Planning, Review, Retrospective*) y la documentación específica de cada ciclo, accede a las páginas correspondientes:
 
-* Sprint 1 - Especificación del proyecto (Entregado el 30/09/2026)*
-* Sprint 2 - Desafíos éticos IA (Entregado el 11/10/2026)*
-* Sprint 3 - Implicaciones Sociales de la IA (En curso — Entrega el 25/10/2026)*
+* Sprint 1 - Especificación del proyecto *(Entregado el 30/09/2026)*
+* Sprint 2 - Desafíos éticos IA *(Entregado el 11/10/2026)*
+* Sprint 3 - Implicaciones Sociales de la IA *(En curso — Entrega el 25/10/2026)*
 * Sprint 4 - Propiedad intelectual *(Próximamente)*
 * Sprint 5 - Privacidad *(Próximamente)*
 * Sprint 6 - Model Card Final *(Próximamente)*

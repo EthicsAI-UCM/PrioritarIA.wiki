@@ -80,11 +80,13 @@ Asimismo, la totalidad del equipo participará conjuntamente en la redacción y 
 # AI Log - 3º Sprint
 
 ### Entrada 1
-- **Fecha:**
-- **Herramienta:** 
-- **Usado por:** 
-- **Prompt:** 
-- **Output:**
-- **¿Cómo se usó? / ¿qué se cambió?:** 
-- **Crítica al output:** 
-- **Enlace al log:** 
+- **Fecha:** 24/10/2026
+- **Herramienta:** ChatGPT
+- **Usado por:** Lucía
+- **Prompt:** "Hola, quiero que me crees una tabla que sea visual y que quepa en una hoja vertical A4, con los siguientes riesgos: 
+Quiero que cada fila sea un riesgo y las columnas sean: nombre, descripción (tiene q ser muy breve), gravedad (baja, media, alta, critica) , probabilidad (baja, media, alta), prevención y contingencia.
+Los conceptos en la tabla tienen que estar muy resumidos, ya que ya los explicamos bien en texto en el siguiente apartado."
+- **Output:** La imagen de la tabla.
+- **¿Cómo se usó? / ¿qué se cambió?:** La usé para el apartado 2 del Anexo - Tabla de Riesgos. Le pasé lo que yo había escrito en el apartado 3 (los riesgos especificados uno a uno con texto y con las columnas que quería que saliessen) y a raíz de esto me hizo una tabla más visual de los riesgos.
+- **Crítica al output:** Tuve que mandarle varias correciones para que hiciese la tabla como yo la tenía pensada en mente. Al cuarto intento ya devolvió la imagen de la tabla que quería. Es útil esta herramienta para generación de imágenes ya que queda visualmente estético pero tiene la desventaja de que los fallos no se pueden corregir manualmente sino que hay que volver a pedirle al agente que genere la tabla desde el principio.
+- **Enlace al log:** https://chatgpt.com/share/6adcdd40-1540-83ed-be0b-332c04e034b9

@@ -41,25 +41,25 @@ Hemos aplicado la metodología ágil Scrum coordinando las tareas mediante un ta
 * Fortalezas: Perfeccionismo, meticulosidad, empatía y visión ética.
 * Responsabilidades: Es el líder de servicio responsable de establecer Scrum conforme la guía, ayudando a todos a entender el funcionamiento de Scrum. Garantiza el rendimiento efectivo del equipo.
 
-* **Maria del Carmen Granados Villa**
+**Maria del Carmen Granados Villa**
 * Rol Scrum: **Team Advocate**
 * Perfil: NSEO Sur | MBTI ENFJ (Protagonist)
 * Fortalezas: Escucha activa, comunicación empática, mediación y cohesión entre el grupo.
 * Responsabilidades: Vela por la integración, motivación y bienestar del grupo, garantizando la aplicación de los valores de Scrum.
 
-* **Carla López Priego**
+**Carla López Priego**
 * Rol Scrum: **Experta Git**
 * Perfil: NSEO Norte | MBTI ESFJ-A (Consul)
 * Fortalezas: Orden, método, resolución técnica y responsable.
 * Responsabilidades: Es la responsable de la infraestructura del repositorio, el control de las versiones y el soporte técnico a los compañeros en GitHub.
 
-* **Lucía Gimenez García**
+**Lucía Gimenez García**
 * Rol Scrum: **Research Lead**
 * Perfil: NSEO Oeste | MBTI ENFJ (Protagonist)
 * Fortalezas: Pensamiento innovador, visión holística, adaptabilidad y agilidad.
 * Responsabilidades: Lidera el proceso de investigación, sustentado con evidencias sólidas y referencias académicas las decisiones tomadas en el proyecto.
 
-* **Isaura Silva**
+**Isaura Silva**
 * Rol Scrum: **Creative Director**
 * Perfil: NSEO Sur | MBTI ENFJ (Protagonist)
 * Fortalezas: Empatía, compromiso y mentalidad orientada al usuario.

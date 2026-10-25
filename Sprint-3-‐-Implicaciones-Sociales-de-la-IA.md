@@ -83,8 +83,8 @@ Asimismo, la totalidad del equipo participará conjuntamente en la redacción y 
 - **Fecha:** 24/10/2026
 - **Herramienta:** ChatGPT
 - **Usado por:** Lucía
-- **Prompt:** "Hola, quiero que me crees una tabla que sea visual y que quepa en una hoja vertical A4, con los siguientes riesgos: 
-Quiero que cada fila sea un riesgo y las columnas sean: nombre, descripción (tiene q ser muy breve), gravedad (baja, media, alta, critica) , probabilidad (baja, media, alta), prevención y contingencia.
+- **Prompt:** "Hola, quiero que me crees una tabla que sea visual y que quepa en una hoja vertical A4, con los siguientes riesgos:" (aquí le pegué el texto que había escrito en el apartado 3 del Anexo - Tabla de Riesgos)
+"Quiero que cada fila sea un riesgo y las columnas sean: nombre, descripción (tiene q ser muy breve), gravedad (baja, media, alta, critica) , probabilidad (baja, media, alta), prevención y contingencia.
 Los conceptos en la tabla tienen que estar muy resumidos, ya que ya los explicamos bien en texto en el siguiente apartado."
 - **Output:** La imagen de la tabla.
 - **¿Cómo se usó? / ¿qué se cambió?:** La usé para el apartado 2 del Anexo - Tabla de Riesgos. Le pasé lo que yo había escrito en el apartado 3 (los riesgos especificados uno a uno con texto y con las columnas que quería que saliessen) y a raíz de esto me hizo una tabla más visual de los riesgos.

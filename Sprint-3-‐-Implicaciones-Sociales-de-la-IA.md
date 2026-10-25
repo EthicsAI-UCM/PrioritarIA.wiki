@@ -34,11 +34,15 @@ Documento principal de síntesis del proyecto PrioritarIA ("Sprint 3: Implicacio
 
 ## Qué se entregó
 
-- Documento principal de resumen: "Sprint 3 - Implicaciones Sociales de la IA v1.0" (máx. 2 páginas).
-- Apéndice A: "Anexo - Blindaje y especificación v3.0" (revisada tras el debate del Sprint 2).
-- Apéndice B: "Anexo - Tabla de riesgos, líneas rojas y rendición de cuentas v1.0".
-- Apéndice C: "Anexo - Plausibilidad y viabilidad tecnológica horizonte 2030 v1.0".
-- Apéndice D: "Anexo - Usuarios, colectivos vulnerables, sesgos y equidad v1.0".
+- Documento principal de resumen: “Especificación v3.0” (máx. 2 páginas).
+- Apéndice A: “Anexo - Definición del proyecto 2030 v3.0” (especificación revisada tras el debate del Sprint 2).
+- Apéndice B: “Anexo - Tabla de Riesgos v1.0”.
+- Apéndice C: “Anexo - Plausibilidad v1.0”.
+- Apéndice D: “Anexo - Líneas Rojas v1.0”.
+- Apéndice E: “Anexo - Emergencias v1.0”.
+- Apéndice F: “Anexo - Rendición de cuentas y reparación v1.0”.
+- Apéndice G: “Anexo - Usuarios, Sesgos y Colectivos Afectados v1.0”.
+- Anexos actualizados a v2.0: “Anexo - Análisis de riesgos a gran escala”, “Anexo - Explicabilidad en capas”, “Anexo - Personalización” y “Anexo - Robustez y casos límite”.
 
 ## Feedback recibido (pitch y debate)
 

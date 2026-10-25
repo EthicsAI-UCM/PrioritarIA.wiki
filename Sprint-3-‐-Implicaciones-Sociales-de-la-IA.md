@@ -73,7 +73,7 @@ Documento principal de síntesis del proyecto PrioritarIA ("Sprint 3: Implicacio
 - **Lucía (Research Lead):** Análisis de usuarios, colectivos vulnerables e interseccionalidad, identificación de sesgos y definición de compromisos de diseño, y elaboración de la tabla de riesgos de distintos tipos (Apéndices B y G).
 - **Isaura (Creative Director):** Diseño del marco de rendición de cuentas (canales de reclamación, revisión humana y mecanismos de reparación) (Apéndice F) y revisión de la entrega final del sprint.
 - **Carmen (Team Advocate):** Definición de las líneas rojas del sistema (límites y prohibiciones estrictas) (Apéndice D), configuración de los roles del equipo para el Sprint 3.
-- **Marcos (Product Owner):** 
+- **Marcos (Product Owner):** Apoyo en la redacción de la especificación v3.0 (Apéndice A), gestión y priorización del backlog del sprint y revisión de coherencia entre anexos.
 - **Claudia (Scrum Master):** Definición del protocolo de vía rápida y parada de emergencias (Apéndice E), diseño y preparación de la presentación (Pitch) para la exposición del Sprint 3, redacción de la especificación V3.0 del proyecto (Apéndice A), y supervisión de la metodología ágil del equipo.
 - **Carla (Experta Git):** Redacción del estudio de plausibilidad y fragilidades del sistema, gestión de la carpeta `/sprint3/` y sus anexos en GitHub y actualización de la Wiki (Planning, Review y Retrospective).
 

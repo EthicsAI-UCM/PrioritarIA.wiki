@@ -23,7 +23,7 @@ El objetivo final es asegurar una especificación socialmente justa, técnicamen
 
 ## Entregable esperado
 
-Documento principal de síntesis del proyecto PrioritarIA ("Sprint 3: Implicaciones Sociales de la IA", máximo 2 páginas), en formato PDF subido al repositorio de GitHub y enlazado al Foro de Entregas. El resto de especificaciones detalladas se organizarán en los apéndices PDF adjuntos ("Anexo - Blindaje y especificación v3.0", "Anexo - Riesgos, Límites y Rendición de Cuentas", "Anexo - Plausibilidad y Viabilidad 2030" y "Anexo - Usuarios, Sesgos e Interseccionalidad").
+Documento principal de síntesis del proyecto PrioritarIA ("Sprint 3: Implicaciones Sociales de la IA", máximo 2 páginas), en formato PDF subido al repositorio de GitHub y enlazado al Foro de Entregas. El resto de especificaciones detalladas se organizarán en los apéndices PDF adjuntos: A (Definición del proyecto 2030 v3.0), B (Tabla de Riesgos), C (Plausibilidad), D (Líneas Rojas), E (Emergencias), F (Rendición de cuentas y reparación) y G (Usuarios, Sesgos y Colectivos Afectados), además de los anexos actualizados a v2.0 (riesgos a gran escala, explicabilidad en capas, personalización y robustez y casos límite).
 
 ## Riesgos para el sprint
 
@@ -70,12 +70,12 @@ Documento principal de síntesis del proyecto PrioritarIA ("Sprint 3: Implicacio
 
 # Declaración de Contribuciones - 3º Sprint
 
-- **Lucía (Research Lead):** Análisis de usuarios, colectivos vulnerables e interseccionalidad, identificación de sesgos y definición de compromisos de diseño, y elaboración de la tabla de riesgos de distintos tipos (Apéndices B y D).
-- **Isaura (Creative Director):** Diseño del marco de rendición de cuentas (canales de reclamación, revisión humana y mecanismos de reparación) y revisión de la entrega final del sprint.
-- **Carmen (Team Advocate):** Definición de las líneas rojas del sistema (límites y prohibiciones estrictas), configuración de los roles del equipo para el Sprint 3 y redacción de la especificación V3.0 del proyecto (Apéndice A).
+- **Lucía (Research Lead):** Análisis de usuarios, colectivos vulnerables e interseccionalidad, identificación de sesgos y definición de compromisos de diseño, y elaboración de la tabla de riesgos de distintos tipos (Apéndices B y G).
+- **Isaura (Creative Director):** Diseño del marco de rendición de cuentas (canales de reclamación, revisión humana y mecanismos de reparación) (Apéndice F) y revisión de la entrega final del sprint.
+- **Carmen (Team Advocate):** Definición de las líneas rojas del sistema (límites y prohibiciones estrictas) (Apéndice D), configuración de los roles del equipo para el Sprint 3.
 - **Marcos (Product Owner):** 
-- **Claudia Herce Sánchez (Scrum Master):** Definición del protocolo de vía rápida y parada de emergencias (Apéndice B), diseño y preparación de la presentación (Pitch) para la exposición del Sprint 3, y supervisión de la metodología ágil del equipo.
-- **Carla López Priego (Experta Git):** Redacción del estudio de plausibilidad y fragilidades del sistema, gestión de la carpeta `/sprint3/` y sus anexos en GitHub y actualización de la Wiki (Planning, Review y Retrospective).
+- **Claudia (Scrum Master):** Definición del protocolo de vía rápida y parada de emergencias (Apéndice E), diseño y preparación de la presentación (Pitch) para la exposición del Sprint 3, redacción de la especificación V3.0 del proyecto (Apéndice A)., y supervisión de la metodología ágil del equipo.
+- **Carla (Experta Git):** Redacción del estudio de plausibilidad y fragilidades del sistema, gestión de la carpeta `/sprint3/` y sus anexos en GitHub y actualización de la Wiki (Planning, Review y Retrospective).
 
 **Trabajo colaborativo del equipo:**
 Asimismo, la totalidad del equipo participará conjuntamente en la redacción y síntesis del documento principal del resumen del Sprint 3 y la preparación del debate correspondiente.

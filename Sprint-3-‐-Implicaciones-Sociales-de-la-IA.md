@@ -11,9 +11,9 @@ El objetivo final es asegurar una especificación socialmente justa, técnicamen
 * **Marcos Poza Calvo** - Product Owner *(NSEO: Norte)*
 * **Claudia Herce Sánchez** - Scrum Master *(NSEO: Este)*
 * **Maria del Carmen Granados Villa** - Team Advocate *(NSEO: Sur)*
-* **Carla López Priego** - Experta en Git *(NSEO: Este)*
+* **Carla López Priego** - Experta en Git *(NSEO: Norte)*
 * **Lucía Gimenez García** - Research Lead *(NSEO: Oeste)*
-* **Isaura Silva** - Creative Director *(NSEO: Sur)*
+* **Isaura Silva** - Creative Director *(NSEO: Este)*
 
 ## Decisiones clave tomadas
 

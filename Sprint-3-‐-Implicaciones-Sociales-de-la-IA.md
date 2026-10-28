@@ -65,15 +65,15 @@ Documento principal de síntesis del proyecto PrioritarIA ("Sprint 3: Implicacio
 
 - **Frecuencia de supervisión humana caso por caso:**
   - *Pregunta:* ¿Hay un trabajador comprobando caso por caso o solo se revisa periódicamente?
-  - *Respuesta:* La propuesta del algoritmo es un dictamen no vinculante. Todas las resoluciones son firmadas por una persona. Los expedientes estándar sin dudas ni alertas reciben la conformidad técnica, mientras que las situaciones graves, saltos de posición o "casos dudosos" requieren una revisión humana completa e individualizada.
+  - *Respuesta:* Todas las resoluciones son firmadas por una persona. Los expedientes estándar sin dudas ni alertas reciben la conformidad técnica, mientras que las situaciones graves, saltos de posición o "casos dudosos" requieren una revisión humana completa e individualizada.
 
 - **Reparación patrimonial y reincorporación tras errores algorítmicos:**
-  - *Incoherencia:* Si un error provoca que una familia no reciba una ayuda (ej. vivienda) y se detecta meses después, ¿cómo se revierte sin perjudicar a los demás?
-  - *Punto a corregir en Sprint 4:* No se promete la alteración retroactiva arbitraria de colas ya cerradas. Se activa la vía de **Responsabilidad Patrimonial de la Administración (Ley 40/2015)** mediante compensación económica o administrativa externa y la asignación prioritaria de oficio en la siguiente convocatoria, respetando la normativa de la prestación.
+  - *Incoherencia:* Si un error provoca que una familia no reciba una ayuda y se detecta meses después, ¿cómo se revierte sin perjudicar a los demás?
+  - *Punto a corregir en Sprint 4:* No se promete la alteración retroactiva arbitraria de colas ya cerradas. Se activa la vía de **Responsabilidad Patrimonial de la Administración** mediante compensación económica o administrativa externa y la asignación prioritaria de oficio en la siguiente convocatoria, respetando la normativa de la prestación.
 
 - **Asignación de costes y responsabilidad jurídica por fallos del sistema:**
   - *Pregunta:* Cuando el sistema comete un error grave con una familia, ¿quién asume la responsabilidad y los costes, el proveedor o el ayuntamiento?
-  - *Respuesta:* Los costes y la responsabilidad jurídica corresponden al Ayuntamiento como órgano responsable de la actuación administrativa automatizada (Ley 40/2015). El proveedor tecnológico es responsable del correcto funcionamiento del software según las especificaciones y de subsanar los defectos técnicos identificados.
+  - *Respuesta:* Los costes y la responsabilidad jurídica corresponden al Ayuntamiento como órgano responsable de la actuación administrativa automatizada. El proveedor tecnológico es responsable del correcto funcionamiento del software según las especificaciones y de subsanar los defectos técnicos identificados.
 
 - **Sensibilidad de las métricas de equidad en municipios pequeños:**
   - *Limitación identificada:* La alerta automática de desviación de equidad se basa en muestras de al menos 30 expedientes. En ayuntamientos pequeños de menor población este umbral no se alcanza por convocatoria.

@@ -46,7 +46,42 @@ Documento principal de síntesis del proyecto PrioritarIA ("Sprint 3: Implicacio
 
 ## Feedback recibido (pitch y debate)
 
-`[PENDIENTE — se rellenará tras la presentación y debate del Sprint 3]`
+### 1. Feedback sobre la Presentación y Exposición oral (Pitch)
+- **Claridad Estructurada:** Al repartir la articulación en tres bloques principales (supervisión humana, modelo transparente/determinista y protección ante el *gaming*) comunicamos de forma clara las garantías del sistema.
+- **Técnica de Exposición e Integración Multilingüe:** La intervención en inglés por parte de Isaura (*Creative Director*) al abordar colectivos vulnerables aportó un valor diferencial a la presentación. 
+
+### 2. Feedback del Debate (Ataque y Defensa)
+- **Manipulación interna y abuso de poder por trabajadores públicos:**
+  - *Pregunta:* ¿Cómo se evita que un trabajador beneficie a su círculo manipulando el orden de la lista?
+  - *Respuesta:* Es altamente improbable debido al protocolo de doble firma obligatoria. Cualquier modificación del orden exige la selección de un motivo de catálogo cerrado (más texto libre) y el aval firmado de un segundo trabajador o coordinador. Toda la acción queda registrada de forma inmutable en el *audit log*.
+
+- **Alcance del despliegue y personalización municipal:**
+  - *Pregunta:* ¿Quién implementa el sistema en la web municipal y si existen versiones distintas por ayuntamiento?
+  - *Respuesta:* PrioritarIA se distribuye como un software estandarizado que se integra mediante API en la sede electrónica o como aplicación independiente de los Servicios Sociales municipales. Se mantiene el núcleo determinista del producto para todos los ayuntamientos.
+
+- **Sesgo de automatización (*Automation Bias*) y sobrecarga laboral:**
+  - *Incoherencia:* Al exigir justificantes y segunda firma para *corregir* la IA, pero no exigir nada para *aceptar* la propuesta, se pone una traba al cambio que puede incentivar la aceptación masiva sin revisión por parte de trabajadores sobrecargados.
+  - *Punto a corregir para Sprint 4:* La responsabilidad jurídica recae íntegramente en el trabajador que firma. No obstante, para mitigar la aceptación pasiva, el sistema bloquea la firma sin visualización previa del vector SHAP y programa auditorías aleatorias mensuales con métricas sobre la tasa de modificación de cada empleado.
+
+- **Frecuencia de supervisión humana caso por caso:**
+  - *Pregunta:* ¿Hay un trabajador comprobando caso por caso o solo se revisa periódicamente?
+  - *Respuesta:* La propuesta del algoritmo es un dictamen no vinculante. Todas las resoluciones son firmadas por una persona. Los expedientes estándar sin dudas ni alertas reciben la conformidad técnica, mientras que las situaciones graves, saltos de posición o "casos dudosos" requieren una revisión humana completa e individualizada.
+
+- **Reparación patrimonial y reincorporación tras errores algorítmicos:**
+  - *Incoherencia:* Si un error provoca que una familia no reciba una ayuda (ej. vivienda) y se detecta meses después, ¿cómo se revierte sin perjudicar a los demás?
+  - *Punto a corregir en Sprint 4:* No se promete la alteración retroactiva arbitraria de colas ya cerradas. Se activa la vía de **Responsabilidad Patrimonial de la Administración (Ley 40/2015)** mediante compensación económica o administrativa externa y la asignación prioritaria de oficio en la siguiente convocatoria, respetando la normativa de la prestación.
+
+- **Asignación de costes y responsabilidad jurídica por fallos del sistema:**
+  - *Pregunta:* Cuando el sistema comete un error grave con una familia, ¿quién asume la responsabilidad y los costes, el proveedor o el ayuntamiento?
+  - *Respuesta:* Los costes y la responsabilidad jurídica corresponden al Ayuntamiento como órgano responsable de la actuación administrativa automatizada (Ley 40/2015). El proveedor tecnológico es responsable del correcto funcionamiento del software según las especificaciones y de subsanar los defectos técnicos identificados.
+
+- **Sensibilidad de las métricas de equidad en municipios pequeños:**
+  - *Limitación identificada:* La alerta automática de desviación de equidad se basa en muestras de al menos 30 expedientes. En ayuntamientos pequeños de menor población este umbral no se alcanza por convocatoria.
+  - *Punto a corregir para Sprint 4:* Para municipios con bajo volumen de datos, las métricas de equidad no operarán aisladas por convocatoria local, sino agregando histórico o aplicando pruebas de equidad adaptadas a muestras pequeñas para evitar falsos positivos o falta de detección.
+
+- **Control de variables proxy indirectas (Estilo, lenguaje y apellidos):**
+  - *Pregunta:* Si se ocultan nacionalidad y zona, ¿qué ocurre con sesgos indirectos procedentes de la forma de hablar, escribir o los apellidos?
+  - *Respuesta:* La seudonimización mediante *hash* no reversible elimina nombres y apellidos del motor de priorización. La forma de hablar no se captura en el formulario, y los campos de texto libre u observaciones **no entran en el cálculo del algoritmo**, utilizándose únicamente para la lectura visual del trabajador social.
 
 
 # Sprint Retrospective - 3º Sprint.

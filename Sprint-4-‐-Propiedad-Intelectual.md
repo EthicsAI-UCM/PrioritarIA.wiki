@@ -96,10 +96,10 @@ Asimismo, la totalidad del equipo participó conjuntamente en la síntesis del d
 # AI Log - 4º Sprint
 
 ### Entrada 1
-- **Fecha:** 
-- **Herramienta:** 
-- **Usado por:** 
-- **Prompt:** 
-- **Output:** 
-- **¿Cómo se usó? / ¿qué se cambió?:** 
-- **Enlace al log:** `[Insertar enlace público de la conversación]`
+- **Fecha:** 04/11/2026
+- **Herramienta:** ChatGPT 
+- **Usado por:** Lucía 
+- **Prompt:** "Hola, quiero que me crees una imagen que me sirva de logo/marca para este trabajo cuyo nombre de la empresa es PrioritarIA. Te paso lo que quiero que tenga: " [Aquí enlacé el texto del apartado 3 sobre la descripción de cómo queríamos el logo]
+- **Output:**  La imagen creada del logo.
+- **¿Cómo se usó? / ¿qué se cambió?:** Se utilizó para la creación de la imagen del logo de PrioritarIA.
+- **Enlace al log:** https://chatgpt.com/c/6aeb97e9-a664-83ed-bc13-eecc3a40db5c

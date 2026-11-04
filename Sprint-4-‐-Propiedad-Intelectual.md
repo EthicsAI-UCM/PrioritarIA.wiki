@@ -86,6 +86,7 @@ Documento principal de síntesis del proyecto PrioritarIA ("Sprint 4: Propiedad 
 - **Isaura (Creative Director):** 
 - **Carmen (Team Advocate):** 
 - **Marcos (Product Owner):** 
+Redacción del Apéndice I, "Modelos de Negocio en Software Libre y Análisis de Lock-In": elección del modelo de servicios y soporte sobre el código con licencia EUPL-1.2, comparación con tres modelos descartados (open core, doble licencia y SaaS gestionado), análisis de riesgos de lock-in y de conflicto con la comunidad, y límites éticos del modelo de negocio.
 - **Claudia (Scrum Master):** 
 - **Carla (Experta Git):** 
 **Trabajo colaborativo del equipo:**

@@ -103,3 +103,17 @@ Asimismo, la totalidad del equipo participó conjuntamente en la síntesis del d
 - **Output:**  La imagen creada del logo.
 - **¿Cómo se usó? / ¿qué se cambió?:** Se utilizó para la creación de la imagen del logo de PrioritarIA.
 - **Enlace al log:** https://chatgpt.com/c/6aeb97e9-a664-83ed-bc13-eecc3a40db5c
+
+### Entrada 2
+- **Fecha:** 06/11/2026
+- **Herramienta:** Claude 
+- **Usado por:** Carmen 
+- **Prompt:** Necesito que me hagas una tabla que para dejar clara la rendición de cuentas de nuestro proyecto prioritarIA, en una imagen sencilla y corporativa.
+//
+Esto es lo que quiero que tenga: 
+Origen: Fallo del sistema: el producto no cumple sus especificaciones (cálculo erróneo, prueba de invarianza que falla). Error del personal: modificación indebida o confirmación sin criterio. Criterio o baremo mal fijado. Dato erróneo procedente de otra administración
+Responde ante la persona: ayuntamiento (a todo)
+Quién corrige y asume el coste final: Proveedor: corrige el fallo y responde ante el ayuntamiento según el contrato. Ayuntamiento, con la responsabilidad disciplinaria individual que corresponda. Órgano municipal que aprobó el baremo. Administración de origen: debe rectificar el dato
+- **Output:**  La imagen creada de la tabla.
+- **¿Cómo se usó? / ¿qué se cambió?:** Se utilizó para la creación de la imagen de una tabla para explicar de forma visual más clara una idea para corregir algunas cosas debatidas en el sprint anterior.
+- **Enlace al log:** https://claude.ai/share/1b1be8b6-d46f-4987-98a6-277612146217

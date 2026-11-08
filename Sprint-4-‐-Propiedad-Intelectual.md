@@ -30,12 +30,12 @@ El objetivo final es consolidar una solución éticamente gobernada, legalmente 
 
 ## Entregable esperado
 
-Documento principal de síntesis del proyecto PrioritarIA ("Sprint 4: Propiedad Intelectual, Licenciamiento y Modelo de Negocio", máximo 2 páginas en formato PDF), subido al repositorio de GitHub y enlazado al Foro de Entregas. La especificación detallada se organizará en los siguientes apéndices PDF adjuntos:
+Documento principal de síntesis del proyecto PrioritarIA ("Especificación v4.0", máximo 2 páginas en formato PDF), subido al repositorio de GitHub y enlazado al Foro de Entregas. La especificación detallada se organizará en los siguientes apéndices PDF adjuntos:
 - **Apéndice A (v4.0):** Definición del proyecto revisada y blindada tras las críticas del debate del Sprint 3.
-- **Apéndice H (v1.0):** Estudio de Licenciamiento, Incompatibilidades y Licencia de Código Libre elegida (con archivo `LICENSE` en la raíz de GitHub).
-- **Apéndice I (v1.0):** Modelos de Negocio en Software Libre, evaluación de alternativas y análisis de *lock-in* / gobernanza.
-- **Apéndice J (v1.0):** Bill of Materials (Software BOM) e Inventario de Activos de Propiedad Intelectual.
-- **Apéndice K (v1.0):** Estándares Comunitarios de GitHub (*Community Standards*) y políticas de contribución pública.
+- **Apéndice B (v1.0):** Estudio de Licenciamiento, Incompatibilidades y Licencia de Código Libre elegida (con archivo `LICENSE` en la raíz de GitHub).
+- **Apéndice C (v1.0):** Modelos de Negocio en Software Libre, evaluación de alternativas y análisis de *lock-in* / gobernanza.
+- **Apéndice D (v1.0):** Marcas, naming e identidad visual.
+- **Apéndice E (v1.0):** Protocolo de respuesta a reclamaciones de PI.
 
 ## Riesgos para el sprint
 
@@ -58,7 +58,6 @@ cuentas y reparación, usuarios, sesgos y colectivos afectados, plausibilidad.
 - Actualizados a v3.0: análisis de riesgos a gran escala, explicabilidad en capas, 
 personalización, robustez y casos límite 
 - Archivo `LICENSE` alojado en la raíz del repositorio de GitHub.
-- Ficheros comunitarios de GitHub (`CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, `SECURITY.md`, etc.).
 
 
 ## Feedback recibido (pitch y debate)
@@ -91,7 +90,7 @@ personalización, robustez y casos límite
 - **Isaura (Creative Director):** Diseño del protocolo y flujo de respuesta a reclamaciones (takedown) por derechos de autor, marcas o patentes (tiempos de respuesta, comunicación con la persona reclamante y mecanismo de retirada rápida de materiales).
 - **Carmen (Team Advocate):** Diseño de la presentación (Pitch) para la defensa del Sprint 4, redacción de la Especificación v4.0 del proyecto (documento principal de 2 páginas y blindaje del Apéndice A) y coordinación del bienestar del equipo.
 - **Marcos (Product Owner):** Redacción del Apéndice I, "Modelos de Negocio en Software Libre y Análisis de Lock-In": elección del modelo de servicios y soporte sobre el código con licencia EUPL-1.2, comparación con tres modelos descartados (open core, doble licencia y SaaS gestionado), análisis de riesgos de lock-in y de conflicto con la comunidad, y límites éticos del modelo de negocio.
-- **Claudia (Scrum Master):** Especificación de los componentes del proyecto (código, datos, modelo y documentación), definición y justificación de sus respectivas licencias, análisis de incompatibilidades jurídicas y facilitación de la metodología Scrum.
+- **Claudia (Scrum Master):** Especificación de los componentes del proyecto (código, datos, modelo y documentación), definición y justificación de sus respectivas licencias, análisis de incompatibilidades jurídicas y facilitación de la metodología Scrum. Redacción del documento resumen para este sprint.
 - **Carla (Experta Git):** Diseño de la presentación (Pitch) para la defensa del Sprint 4, gestión y estructuración de la carpeta `/sprint4/`, auditoría de subidas progresivas en GitHub y actualización de la Wiki (Planning, Review y Retrospective).
 
 **Trabajo colaborativo del equipo:**

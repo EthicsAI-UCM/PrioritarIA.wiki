@@ -49,12 +49,17 @@ Documento principal de síntesis del proyecto PrioritarIA ("Sprint 4: Propiedad 
 
 - Documento principal de resumen: “Especificación v4.0 - Propiedad Intelectual, Licenciamiento y Modelo de Negocio” (máx. 2 páginas en PDF).
 - Apéndice A (v4.0): “Anexo - Definición del proyecto 2030 v4.0” (actualizado con el blindaje del debate del Sprint 3).
-- Apéndice H: “Anexo - Licenciamiento de Componentes e Incompatibilidades v1.0”.
-- Apéndice I: “Anexo - Modelos de Negocio en Software Libre y Análisis de Lock-In v1.0”.
-- Apéndice J: “Anexo - Bill of Materials (Software BOM) e Inventario de Activos de PI v1.0”.
-- Apéndice K: “Anexo - GitHub Community Standards y Gobernanza v1.0”.
+- Apéndice B - Componentes y sus Licencias v1.0 
+- Apéndice C - Modelos de Negocio en Software Libre v1.0 
+- Apéndice D - Marcas y Naming v1.0 
+- Apéndice E - Protocolo de Respuesta a reclamaciones v1.0 
+- Actualizados a v2.0: tabla de riesgos, líneas rojas, emergencias, rendición de 
+cuentas y reparación, usuarios, sesgos y colectivos afectados, plausibilidad.
+- Actualizados a v3.0: análisis de riesgos a gran escala, explicabilidad en capas, 
+personalización, robustez y casos límite 
 - Archivo `LICENSE` alojado en la raíz del repositorio de GitHub.
 - Ficheros comunitarios de GitHub (`CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, `SECURITY.md`, etc.).
+
 
 ## Feedback recibido (pitch y debate)
 

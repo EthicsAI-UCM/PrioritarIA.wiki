@@ -82,13 +82,13 @@ Documento principal de síntesis del proyecto PrioritarIA ("Sprint 4: Propiedad 
 
 # Declaración de Contribuciones - 4º Sprint
 
-- **Lucía (Research Lead):** 
-- **Isaura (Creative Director):** 
-- **Carmen (Team Advocate):** 
-- **Marcos (Product Owner):** 
-Redacción del Apéndice I, "Modelos de Negocio en Software Libre y Análisis de Lock-In": elección del modelo de servicios y soporte sobre el código con licencia EUPL-1.2, comparación con tres modelos descartados (open core, doble licencia y SaaS gestionado), análisis de riesgos de lock-in y de conflicto con la comunidad, y límites éticos del modelo de negocio.
-- **Claudia (Scrum Master):** 
-- **Carla (Experta Git):** 
+- **Lucía (Research Lead):** Análisis y desarrollo de marcas y naming (propuesta de nombre, logotipo, búsqueda exploratoria de colisiones en registros de propiedad industrial y guía mínima de uso de marca), y participación en el blindaje conceptual tras el debate del Sprint 3.
+- **Isaura (Creative Director):** Diseño del protocolo y flujo de respuesta a reclamaciones (takedown) por derechos de autor, marcas o patentes (tiempos de respuesta, comunicación con la persona reclamante y mecanismo de retirada rápida de materiales).
+- **Carmen (Team Advocate):** Diseño de la presentación (Pitch) para la defensa del Sprint 4, redacción de la Especificación v4.0 del proyecto (documento principal de 2 páginas y blindaje del Apéndice A) y coordinación del bienestar del equipo.
+- **Marcos (Product Owner):** Redacción del Apéndice I, "Modelos de Negocio en Software Libre y Análisis de Lock-In": elección del modelo de servicios y soporte sobre el código con licencia EUPL-1.2, comparación con tres modelos descartados (open core, doble licencia y SaaS gestionado), análisis de riesgos de lock-in y de conflicto con la comunidad, y límites éticos del modelo de negocio.
+- **Claudia (Scrum Master):** Especificación de los componentes del proyecto (código, datos, modelo y documentación), definición y justificación de sus respectivas licencias, análisis de incompatibilidades jurídicas y facilitación de la metodología Scrum.
+- **Carla (Experta Git):** Diseño de la presentación (Pitch) para la defensa del Sprint 4, gestión y estructuración de la carpeta `/sprint4/`, auditoría de subidas progresivas en GitHub y actualización de la Wiki (Planning, Review y Retrospective).
+
 **Trabajo colaborativo del equipo:**
 Asimismo, la totalidad del equipo participó conjuntamente en la síntesis del documento principal de 2 páginas y en la preparación de las defensas para el debate.
 
